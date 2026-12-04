@@ -154,10 +154,10 @@
       "agenda": {
         "padrao": "Toda terça e quinta",
         "proximas": [
-          "2026-11-24",
-          "2026-11-26",
-          "2026-12-01",
-          "2026-12-03"
+          "2026-12-08",
+          "2026-12-10",
+          "2026-12-15",
+          "2026-12-17"
         ],
         "fonte": "Google Agenda do Dr. Gabriel, padrão confirmado por ele em 21/11/2026",
         "confirmado": true,
@@ -185,7 +185,6 @@
       "agenda": {
         "padrao": "Segunda-feira, a cada 15 dias",
         "proximas": [
-          "2026-11-23",
           "2026-12-07",
           "2026-12-21"
         ],
@@ -214,8 +213,6 @@
       "agenda": {
         "padrao": "Segunda-feira, a cada 15 dias",
         "proximas": [
-          "2026-11-30",
-          "2026-12-03",
           "2026-12-14",
           "2026-12-28"
         ],
@@ -247,8 +244,7 @@
       "agenda": {
         "padrao": "Segunda-feira, a cada 15 dias (mesmo dia da Vila Rica da Lapa)",
         "proximas": [
-          "2026-11-30",
-          "2026-12-10",
+          "2026-12-07",
           "2026-12-21"
         ],
         "fonte": "Google Agenda do Dr. Gabriel, padrão confirmado por ele em 21/11/2026",
@@ -262,7 +258,7 @@
         "wa": "5577991862121"
       },
       "instagram": "@clinvilarica",
-      "_conferir": "Falta o número do imóvel."
+      "_conferir": "Instagram oficial @clinvilarica confirma Av. São Paulo, Centro e (77) 99186-2121, sem número do imóvel (dez/2026)."
     },
     {
       "medico": "gabriel",
@@ -274,7 +270,6 @@
       "agenda": {
         "padrao": "Sexta-feira à tarde, a cada 15 dias",
         "proximas": [
-          "2026-12-04",
           "2026-12-11",
           "2026-12-25"
         ],
@@ -325,7 +320,7 @@
         "Biópsia de próstata"
       ],
       "instagram": "@climefiespecialidades",
-      "_conferir": "Falta o número do imóvel."
+      "_conferir": "Instagram oficial confirma R. Pres. Juscelino Kubitschek, sem número do imóvel (dez/2026)."
     },
     {
       "medico": "gabriel",
@@ -359,8 +354,8 @@
       "cidade": "Serra Dourada",
       "clinica": "Clínica Vilas Boas",
       "tipo": "consulta",
-      "endereco": "Rua Getúlio Vargas, 336 – Centro, CEP 47740-000, Serra Dourada - BA",
-      "maps": "https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica%20Vilas%20Boas%20e%20Laborat%C3%B3rio%20Labmed%2C%20Rua%20Get%C3%BAlio%20Vargas%2C%20336%20%E2%80%93%20Centro%2C%20CEP%2047740-000%2C%20Serra%20Dourada%20-%20BA",
+      "endereco": "Serra Dourada - BA (confirme o endereço pelo WhatsApp)",
+      "maps": "https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica%20Vilas%20Boas%20Serra%20Dourada%20BA",
       "agenda": {
         "padrao": "Quinta ou sexta, cerca de 1 vez por mês (mesmo dia de Santana)",
         "proximas": [],
@@ -379,7 +374,7 @@
         "Biópsia de próstata"
       ],
       "instagram": "@vilasboasserradourada",
-      "_conferir": "Telefone do diretório difere do WhatsApp que você passou (9162-1963)."
+      "_conferir": "Endereço antigo (Av./Rua Getúlio Vargas, 336/344) aparece como 'Permanentemente fechado' no Google Maps; a clínica não publica o novo. WhatsApp (77) 99162-1963 confirmado no Instagram oficial (dez/2026)."
     },
     {
       "medico": "gabriel",
@@ -393,7 +388,6 @@
       "agenda": {
         "padrao": "Sexta-feira, a cada 15 dias",
         "proximas": [
-          "2026-12-04",
           "2026-12-18"
         ],
         "fonte": "Google Agenda do Dr. Gabriel, padrão confirmado por ele em 21/11/2026",
@@ -471,9 +465,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica%20Vida%2C%20Rua%20Godofredo%20Guedes%2C%20351%20%E2%80%93%20T%C3%A9rreo%2C%20Centro%2C%20CEP%2046470-000%2C%20Riacho%20de%20Santana%20-%20BA",
       "agenda": {
         "padrao": "Geralmente quinta-feira, 1 a 2 vezes por mês",
-        "proximas": [
-          "2026-11-26"
-        ],
+        "proximas": [],
         "fonte": "Google Agenda do Dr. Gabriel, padrão confirmado por ele em 21/11/2026",
         "confirmado": true,
         "nivel": "mensal",
@@ -542,14 +534,14 @@
       "logo": "logos/clinicas/medlab-botupora.jpg",
       "whatsapp": {
         "exibicao": "(77) 98867-0018",
-        "wa": "5577988670018",
-        "_obs": "WhatsApp público da MedLab é (77) 99171-3384 — confirmar qual usar"
+        "wa": "5577988670018"
       },
       "instagram": "@medlabclinica",
       "telefone_fixo": "(77) 3678-2070",
       "email": "medlabclinica@yahoo.com.br",
       "horario": "Seg–Sáb 7h–17h (CNES)",
-      "_conferir": "O WhatsApp público (99171-3384) difere do que você passou (8867-0018)."
+      "_conferir": null,
+      "_fonte_whatsapp": "Instagram oficial @medlabclinica: (77) 9 8867-0018 (dez/2026)"
     },
     {
       "medico": "gabriel",
@@ -561,7 +553,6 @@
       "agenda": {
         "padrao": "Cirurgias às quartas, a cada 15 dias",
         "proximas": [
-          "2026-12-02",
           "2026-12-16",
           "2026-12-30"
         ],
