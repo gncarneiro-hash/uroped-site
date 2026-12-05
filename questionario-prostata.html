@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Questionário de Sintomas da Próstata (IPSS) online | Uroped</title>
+  <meta name="description" content="Responda em 2 minutos o Escore Internacional de Sintomas Prostáticos (IPSS) e veja se seus sintomas urinários são leves, moderados ou graves. Dr. Gabriel Neves Carneiro, urologista — Bom Jesus da Lapa - BA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/assistente.css">
+  <link rel="stylesheet" href="css/natal.css">
+  <script src="js/natal.js"></script>
+  <style>
+    .q-card { background: var(--bg-white); border: 1px solid var(--border-light); border-radius: var(--radius-lg); padding: 20px 22px; box-shadow: var(--shadow-subtle); }
+    .q-card legend { font-family: var(--font-heading); font-weight: 700; font-size: 16px; color: var(--text-title); line-height: 1.4; padding: 0; margin-bottom: 12px; }
+    .q-card fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+    .q-num { color: var(--primary); margin-right: 6px; }
+    .opcoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
+    .opcoes label { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 8px 12px; border: 1px solid var(--border-light); border-radius: var(--radius-sm); font-size: 14px; color: var(--text-body); cursor: pointer; background: var(--bg-page); }
+    .opcoes input { accent-color: var(--primary); width: 18px; height: 18px; flex-shrink: 0; }
+    .opcoes label:has(input:checked) { border-color: var(--primary); background: var(--primary-light); color: var(--text-title); font-weight: 600; }
+    .q-card.falta { border-color: #C8462A; }
+    #resultado { display: none; border-radius: var(--radius-lg); padding: 26px; border: 2px solid var(--primary); background: var(--bg-white); box-shadow: var(--shadow-subtle); }
+    #resultado .pontos { font-family: var(--font-heading); font-size: 48px; font-weight: 800; color: var(--primary); line-height: 1; }
+    #resultado .faixa { font-family: var(--font-heading); font-size: 22px; font-weight: 800; margin: 6px 0 10px; }
+    #resultado p { font-size: 15px; line-height: 1.6; color: var(--text-body); margin: 0 0 10px; }
+    .barra { height: 10px; border-radius: 999px; background: linear-gradient(90deg, #2E9E5B 0 22%, #E0A92E 22% 57%, #C8462A 57% 100%); position: relative; margin: 14px 0 6px; }
+    .barra span { position: absolute; top: -5px; width: 4px; height: 20px; background: #13262E; border-radius: 2px; }
+    .escala { display: flex; justify-content: space-between; font-size: 12px; color: var(--text-muted); }
+    .btn-calcular { width: 100%; min-height: 52px; border: 0; border-radius: var(--radius-md); background: var(--primary); color: #fff; font-family: var(--font-heading); font-weight: 800; font-size: 17px; cursor: pointer; }
+    .btn-calcular:hover { background: var(--primary-dark); }
+    .alerta { background: #FDF0EC; border: 1px solid #E8B4A4; border-radius: var(--radius-md); padding: 14px 18px; font-size: 14px; line-height: 1.55; color: #3A1A10; }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-content">
+      <div class="topbar-item"><span>Clínica Uroderma (Polo Principal) · Bom Jesus da Lapa - BA</span></div>
+      <div class="topbar-item">
+        <a href="https://wa.me/5577998049628?text=Olá!%20Quero%20agendar%20consulta%20com%20o%20Dr.%20Gabriel%20Carneiro." target="_blank" rel="noopener">WhatsApp: (77) 99804-9628</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="main-header">
+    <div class="container nav-content">
+      <a href="index.html" class="brand-logo" aria-label="Voltar para início">
+        <img src="logos/uroped-logo-transparente.png" alt="Logomarca Uroped" class="brand-logo-img">
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">← Início</a>
+        <a href="gabriel.html">Dr. Gabriel</a>
+        <a href="#questionario">Questionário</a>
+      </nav>
+      <a href="https://wa.me/5577998049628?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Gabriel%20Carneiro." target="_blank" rel="noopener" class="btn-header-cta">
+        <span>Agendar Consulta</span>
+      </a>
+    </div>
+  </header>
+
+  <section class="hero-wrapper" style="padding: 46px 0;">
+    <div class="container" style="max-width: 760px; text-align: center; position: relative; z-index: 1;">
+      <div class="hero-tag">Saúde do Homem · 2 minutos</div>
+      <h1 class="hero-title" style="font-size: 34px;">Questionário de Sintomas da Próstata</h1>
+      <p class="hero-desc" style="margin-left: auto; margin-right: auto;">
+        Levanta várias vezes à noite para urinar? Jato fraco? Sensação de que a bexiga não esvaziou? Responda as 8 perguntas do <strong>IPSS</strong> (Escore Internacional de Sintomas Prostáticos), usado por urologistas no mundo todo, e veja a intensidade dos seus sintomas.
+      </p>
+    </div>
+  </section>
+
+  <section id="questionario" class="section-pad">
+    <div class="container" style="max-width: 760px;">
+      <p style="font-size: 15px; color: var(--text-body); text-align: center; margin: 0 0 20px;">
+        Pense em como você urinou <strong>no último mês</strong>. Suas respostas ficam só no seu celular — nada é enviado ao site.
+      </p>
+
+      <form id="ipss" style="display: flex; flex-direction: column; gap: 14px;" novalidate>
+        <!-- perguntas inseridas pelo script abaixo -->
+        <div id="perguntas" style="display: flex; flex-direction: column; gap: 14px;"></div>
+        <p id="aviso-falta" style="display: none; color: #A3311A; font-weight: 600; text-align: center; margin: 0;">Responda todas as perguntas para ver o resultado.</p>
+        <button type="submit" class="btn-calcular">Ver meu resultado</button>
+      </form>
+
+      <div id="resultado" role="status" aria-live="polite" style="margin-top: 22px;">
+        <div style="font-size: 14px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px;">Sua pontuação</div>
+        <div><span class="pontos" id="r-pontos">0</span> <span style="font-size: 18px; color: var(--text-muted);">de 35</span></div>
+        <div class="barra" aria-hidden="true"><span id="r-marca" style="left: 0%;"></span></div>
+        <div class="escala"><span>0–7 leves</span><span>8–19 moderados</span><span>20–35 graves</span></div>
+        <div class="faixa" id="r-faixa"></div>
+        <p id="r-texto"></p>
+        <p id="r-qv" style="font-size: 14px; color: var(--text-muted);"></p>
+        <a id="r-wa" href="#" target="_blank" rel="noopener" class="btn-hero-primary" style="display: inline-flex; margin-top: 6px;">Agendar avaliação pelo WhatsApp</a>
+        <p style="font-size: 13px; color: var(--text-muted); margin-top: 14px;">
+          O questionário mede a <strong>intensidade dos sintomas</strong>, não dá diagnóstico. Os mesmos sintomas podem ter outras causas (bexiga, infecção, medicamentos, diabetes). Só a consulta, com exame e, se necessário, PSA e ultrassom, define a causa e o tratamento.
+        </p>
+      </div>
+
+      <div class="alerta" style="margin-top: 22px;">
+        <strong>Não espere pelo questionário</strong> e procure atendimento logo se tiver: sangue na urina, dor ou ardência forte ao urinar, febre com sintomas urinários, ou se não conseguir urinar.
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-corporate">
+    <div class="container">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 24px;">
+        <a href="gabriel.html" style="color: #D6F1F5;">Conheça o Dr. Gabriel (Urologia) →</a>
+        <a href="urologia-pediatrica.html" style="color: #D6F1F5;">Urologia Pediátrica →</a>
+      </div>
+      <div class="footer-cfm-compliance" style="padding-top: 20px;">
+        <strong>Dr. Gabriel Neves Carneiro</strong> · CRM-BA 18.689 · RQE 11463 (Urologia) · RQE 8547 (Cirurgia Geral).<br>
+        Questionário baseado no International Prostate Symptom Score (IPSS). Resolução CFM 2.336/2023. Ferramenta educativa; não substitui a consulta médica.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  (function () {
+    var freq = ['Nenhuma vez', 'Menos de 1 vez em 5', 'Menos da metade das vezes', 'Cerca de metade das vezes', 'Mais da metade das vezes', 'Quase sempre'];
+    var perguntas = [
+      { t: 'Com que frequência você ficou com a sensação de que a bexiga não esvaziou completamente depois de urinar?', o: freq },
+      { t: 'Com que frequência você precisou urinar de novo menos de 2 horas depois da última vez?', o: freq },
+      { t: 'Com que frequência o jato parou e recomeçou várias vezes enquanto você urinava?', o: freq },
+      { t: 'Com que frequência você teve dificuldade de segurar a urina (vontade urgente)?', o: freq },
+      { t: 'Com que frequência o jato de urina foi fraco?', o: freq },
+      { t: 'Com que frequência você precisou fazer força para começar a urinar?', o: freq },
+      { t: 'Quantas vezes, em média, você se levantou à noite para urinar, desde a hora de deitar até acordar?', o: ['Nenhuma', '1 vez', '2 vezes', '3 vezes', '4 vezes', '5 vezes ou mais'] },
+      { t: 'Se você tivesse que passar o resto da vida urinando como está agora, como se sentiria?', o: ['Muito satisfeito', 'Satisfeito', 'Mais satisfeito que insatisfeito', 'Indiferente', 'Mais insatisfeito que satisfeito', 'Insatisfeito', 'Muito infeliz'], qv: true }
+    ];
+    var box = document.getElementById('perguntas');
+    perguntas.forEach(function (p, i) {
+      var card = document.createElement('div');
+      card.className = 'q-card';
+      card.id = 'q' + i;
+      var fs = document.createElement('fieldset');
+      var lg = document.createElement('legend');
+      var n = document.createElement('span'); n.className = 'q-num'; n.textContent = (i + 1) + '.';
+      lg.appendChild(n); lg.appendChild(document.createTextNode(p.t + (p.qv ? ' (qualidade de vida)' : '')));
+      fs.appendChild(lg);
+      var op = document.createElement('div'); op.className = 'opcoes';
+      p.o.forEach(function (txt, v) {
+        var lb = document.createElement('label');
+        var inp = document.createElement('input');
+        inp.type = 'radio'; inp.name = 'p' + i; inp.value = v;
+        inp.addEventListener('change', function () { card.classList.remove('falta'); });
+        lb.appendChild(inp); lb.appendChild(document.createTextNode(txt));
+        op.appendChild(lb);
+      });
+      fs.appendChild(op); card.appendChild(fs); box.appendChild(card);
+    });
+
+    document.getElementById('ipss').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var total = 0, qv = null, primeiraFalta = null;
+      perguntas.forEach(function (p, i) {
+        var m = document.querySelector('input[name="p' + i + '"]:checked');
+        var card = document.getElementById('q' + i);
+        if (!m) { card.classList.add('falta'); if (!primeiraFalta) primeiraFalta = card; return; }
+        if (p.qv) qv = +m.value; else total += +m.value;
+      });
+      var aviso = document.getElementById('aviso-falta');
+      if (primeiraFalta) { aviso.style.display = 'block'; primeiraFalta.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+      aviso.style.display = 'none';
+
+      var faixa, cor, texto;
+      if (total <= 7) {
+        faixa = 'Sintomas leves'; cor = '#1F7A45';
+        texto = 'Seus sintomas urinários são leves. Mesmo assim, homens a partir dos 50 anos (ou 45, com histórico familiar ou para homens negros) devem conversar com o urologista sobre a avaliação da próstata.';
+      } else if (total <= 19) {
+        faixa = 'Sintomas moderados'; cor = '#9A6A00';
+        texto = 'Seus sintomas são moderados e já podem estar atrapalhando o dia a dia e o sono. Vale uma avaliação com o urologista: há tratamentos que melhoram bastante esses sintomas.';
+      } else {
+        faixa = 'Sintomas graves'; cor = '#A3311A';
+        texto = 'Seus sintomas são intensos. Recomendamos agendar uma avaliação com o urologista em breve para investigar a causa e discutir o tratamento.';
+      }
+      var qvTxt = ['muito satisfeito', 'satisfeito', 'mais satisfeito que insatisfeito', 'indiferente', 'mais insatisfeito que satisfeito', 'insatisfeito', 'muito infeliz'][qv];
+
+      document.getElementById('r-pontos').textContent = total;
+      document.getElementById('r-marca').style.left = 'calc(' + (total / 35 * 100) + '% - 2px)';
+      var f = document.getElementById('r-faixa'); f.textContent = faixa; f.style.color = cor;
+      document.getElementById('r-texto').textContent = texto;
+      document.getElementById('r-qv').textContent = 'Qualidade de vida: você se sentiria ' + qvTxt + ' (' + qv + ' de 6).' + (qv >= 3 ? ' Quando os sintomas incomodam assim, vale procurar avaliação mesmo com pontuação baixa.' : '');
+      var msg = 'Olá! Fiz o questionário de sintomas da próstata no site da Uroped: ' + total + ' pontos (' + faixa.toLowerCase() + '). Gostaria de agendar uma consulta com o Dr. Gabriel.';
+      document.getElementById('r-wa').href = 'https://wa.me/5577998049628?text=' + encodeURIComponent(msg);
+      var r = document.getElementById('resultado'); r.style.display = 'block';
+      r.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  })();
+  </script>
+  <script src="js/assistente.js" defer></script>
+</body>
+</html>
