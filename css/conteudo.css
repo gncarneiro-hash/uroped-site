@@ -1,0 +1,28 @@
+/* Páginas de conteúdo (exames e tratamentos) — Uroped */
+.indice { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 18px; }
+.indice a { background: #fff; border: 1px solid var(--border-light); border-radius: 999px; padding: 8px 14px; font-size: 14px; font-weight: 600; color: var(--primary); text-decoration: none; }
+.topico { background: var(--bg-white); border: 1px solid var(--border-light); border-radius: var(--radius-lg); padding: 24px; box-shadow: var(--shadow-subtle); scroll-margin-top: 90px; }
+.topico h2 { font-family: var(--font-heading); font-size: 21px; margin: 0 0 10px; color: var(--text-title); }
+.topico h3 { font-family: var(--font-heading); font-size: 17px; margin: 14px 0 6px; color: var(--primary); }
+.topico p { font-size: 15.5px; line-height: 1.65; color: var(--text-body); margin: 0 0 10px; }
+.topico ul { margin: 0 0 8px; padding-left: 20px; font-size: 15.5px; line-height: 1.65; color: var(--text-body); }
+.topico li { margin-bottom: 4px; }
+.topico .procure { margin-top: 12px; background: var(--primary-light); border-radius: var(--radius-sm); padding: 12px 14px; font-size: 14.5px; line-height: 1.55; color: var(--text-title); }
+.urgencia { background: #FDF0EC; border: 2px solid #C8462A; border-radius: var(--radius-lg); padding: 20px 24px; }
+.urgencia h2 { font-family: var(--font-heading); color: #8E2A14; font-size: 20px; margin: 0 0 10px; }
+.urgencia ul { margin: 0; padding-left: 20px; }
+.urgencia li { font-size: 15px; line-height: 1.6; color: #3A1A10; margin-bottom: 4px; }
+.faq-item { border-top: 1px solid var(--border-light); padding: 12px 0; }
+.faq-item summary { font-weight: 700; font-size: 15.5px; color: var(--text-title); cursor: pointer; min-height: 28px; }
+.faq-item p { margin: 8px 0 0; }
+.cta-box { background: var(--primary-light); border-radius: var(--radius-lg); padding: 26px; text-align: center; }
+.cta-box h2 { font-family: var(--font-heading); font-size: 22px; margin: 0 0 8px; color: var(--text-title); }
+.cta-box p { font-size: 15px; color: var(--text-body); margin: 0 0 16px; }
+.refs { font-size: 13px; color: var(--text-muted); line-height: 1.55; padding: 4px 4px 0; }
+.refs ul { padding-left: 18px; margin: 6px 0 10px; }
+.cards-hub { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.card-hub { display: flex; flex-direction: column; gap: 6px; background: var(--bg-white); border: 1px solid var(--border-light); border-radius: var(--radius-lg); padding: 20px; text-decoration: none; box-shadow: var(--shadow-subtle); }
+.card-hub span { font-size: 12px; font-weight: 700; color: var(--primary-accent); text-transform: uppercase; letter-spacing: .5px; }
+.card-hub strong { font-family: var(--font-heading); font-size: 18px; color: var(--text-title); }
+.card-hub p { font-size: 14px; color: var(--text-body); line-height: 1.5; margin: 0; }
+.card-hub:hover { border-color: var(--primary); }
