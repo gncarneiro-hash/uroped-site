@@ -15,7 +15,7 @@
 :root{color-scheme:light dark;
 --bg:light-dark(#fbfaf6,#0f1b26);--ink:light-dark(#13262e,#e8eef1);--mute:light-dark(#4a5c63,#a9b8bf);
 --land:light-dark(#efe9dc,#17283a);--line:light-dark(#e1dccf,#263a4e);--card:light-dark(#ffffff,#152434);
---navy:light-dark(#1b3f66,#8fb6e0);--blue:#418bbc;--mint:#72c2aa;--coral:light-dark(#b4482b,#f5967f);--coralf:#f5826a;--wa:#1f8a4c}
+--navy:light-dark(#1b3f66,#8fb6e0);--blue:#418bbc;--mint:#72c2aa;--coral:light-dark(#b4482b,#f5967f);--coralf:#f5826a;--wa:#1f8a4c;--r1:light-dark(#e3d8bf,#1d3247);--r2:light-dark(#d3c19c,#24405a);--r3:light-dark(#bea47a,#2e4f6e);--rt:light-dark(#7a6240,#9fbcd6)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -30,6 +30,8 @@ h1{font-size:clamp(30px,5vw,46px);font-weight:900;color:var(--navy)}
 .chip:focus-visible,.pin:focus-visible,.row:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .mapbox{position:relative;background:var(--land);border-radius:24px;overflow:hidden;border:1px solid var(--line)}
 .mapbox svg{display:block;width:100%;height:auto}
+.relevo .r1{fill:var(--r1)}.relevo .r2{fill:var(--r2)}.relevo .r3{fill:var(--r3)}
+.serra-lbl{font:italic 700 15px Nunito,Inter,sans-serif;fill:var(--rt);letter-spacing:3px;paint-order:stroke;stroke:var(--land);stroke-width:4px}
 .city text{font:800 15px Nunito,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--land);stroke-width:5px;stroke-linejoin:round}
 .pin{cursor:pointer}.pin .dot{transition:transform .2s}
 .pin.sel .ring{opacity:1}.ring{opacity:0}
@@ -88,8 +90,8 @@ footer{margin-top:30px;font-size:13px;color:var(--mute)}
   </header>
 
   <div class="mapbox">
-    <svg id="map" viewBox="0 0 1000 730" role="img" aria-label="Mapa esquemático das cidades de atendimento no oeste e sudoeste da Bahia"></svg>
-    <span class="note">Mapa esquemático · pinos no centro de cada cidade</span>
+    <svg id="map" viewBox="0 0 1000 730" role="img" aria-label="Mapa esquemático das cidades de atendimento no oeste e sudoeste da Bahia, com o relevo da Serra do Espinhaço a leste"></svg>
+    <span class="note">Esquemático · relevo real acima de 750 m</span>
   </div>
   <div class="legend">
     <span><i style="background:var(--navy)"></i>Urologia · Dr. Gabriel</span>
@@ -135,26 +137,26 @@ const C={
 const LBL={"Santa Maria da Vitória":[0,-22],"Serra Dourada":[0,-22],"Santana":[0,30],"Correntina":[0,30],"Paratinga":[0,-22],"Botuporã":[0,30]};
 const G="uro",N="ped",X="cir";
 const L=[
- {c:"Bom Jesus da Lapa",k:"Clínica Uroderma",t:G,d:"Toda terça e quinta",p:350,w:"557798049628",s:["Clínica principal","Convênios","Estudo urodinâmico","Cistoscopia flexível","Biópsia de próstata","Vasectomia"]},
- {c:"Bom Jesus da Lapa",k:"Clínica Vila Rica",t:G,d:"Segundas, a cada 15 dias",p:350,w:"557791980895"},
+ {c:"Bom Jesus da Lapa",k:"Clínica Uroderma",t:G,d:"Toda terça e quinta",p:350,w:"5577998049628",s:["Clínica principal","Convênios","Estudo urodinâmico","Cistoscopia flexível","Biópsia de próstata","Vasectomia"]},
+ {c:"Bom Jesus da Lapa",k:"Clínica Vila Rica",t:G,d:"Segundas, a cada 15 dias",p:350,w:"5577991980895"},
  {c:"Bom Jesus da Lapa",k:"Vila Rica Kids",t:N,d:"Consulte as datas",p:400,w:"5577981113178",s:["Pediatria geral","Prematuros (follow-up)","Teste do olhinho","Alimentação, sono e vacinas"]},
  {c:"Bom Jesus da Lapa",k:"Odontomed",t:N,d:"Consulte as datas",p:400,w:"5577999110210",s:["Pediatria geral","Prematuros (follow-up)","Teste do olhinho","Alimentação, sono e vacinas"]},
  {c:"Bom Jesus da Lapa",k:"Cemed",t:N,d:"Consulte as datas",p:400,w:"5577991996264",s:["Pediatria geral","Prematuros (follow-up)","Teste do olhinho","Alimentação, sono e vacinas"]},
- {c:"Paratinga",k:"Clivale Med",t:G,d:"Segundas, a cada 15 dias",p:350,w:"557799201219",s:["Cistoscopia flexível","Biópsia de próstata"]},
- {c:"Paratinga",k:"Clivale Med",t:N,d:"Consulte as datas",p:300,w:"557799201219",s:["Pediatria geral","Prematuros (follow-up)","Teste do olhinho","Alimentação, sono e vacinas"]},
- {c:"Serra do Ramalho",k:"Clínica Vila Rica",t:G,d:"Segundas, a cada 15 dias",p:350,w:"557791862121"},
- {c:"Santa Maria da Vitória",k:"Climefi",t:G,d:"Sextas à tarde, a cada 15 dias",p:350,w:"557798413648",s:["Cistoscopia flexível","Biópsia de próstata","Vasectomia"]},
- {c:"Santa Maria da Vitória",k:"Climefi",t:X,d:"Cirurgias particulares",w:"557798413648",s:["Próstata","Pedra nos rins","Vasectomia","Crianças a partir de 6 meses","Hérnia e vesícula"]},
- {c:"Cocos",k:"Climefi",t:G,d:"Sábado, 1 vez por mês",p:380,w:"557791538953",s:["Cistoscopia flexível","Biópsia de próstata"]},
- {c:"Santana",k:"Centro Médico Cárdenas Marin",t:G,d:"Quinta ou sexta, 1 vez por mês",p:350,w:"557781428514",s:["Biópsia de próstata"]},
- {c:"Serra Dourada",k:"Clínica Vilas Boas",t:G,d:"Quinta ou sexta, 1 vez por mês",p:350,w:"557791621963",s:["Biópsia de próstata"]},
- {c:"Correntina",k:"Climec",t:G,d:"Sextas, a cada 15 dias",p:350,w:"557798654077",s:["Cistoscopia flexível","Biópsia de próstata"]},
- {c:"Correntina",k:"Clínica Pedro Guerra",t:G,d:"Sexta, 1 vez por mês",p:350,w:"557798455316"},
- {c:"Correntina",k:"Clínica Vida e Saúde",t:G,d:"Sexta, 1 vez por mês",p:350,w:"557798444004"},
- {c:"Riacho de Santana",k:"Clínica Vida",t:G,d:"Quinta, 1 a 2 vezes por mês",p:350,w:"557799515049",s:["Cistoscopia flexível"]},
- {c:"Macaúbas",k:"Laboratório Pesquisa",t:G,d:"Datas sob consulta",p:null,w:"557799999495",s:["Cistoscopia flexível","Biópsia de próstata"]},
- {c:"Botuporã",k:"Laboratório MedLab",t:G,d:"Datas sob consulta",p:350,w:"557788670018"},
- {c:"Caetité",k:"Fundação Hospital Senhora Santana",t:X,d:"Cirurgias às quartas, a cada 15 dias",w:"557799418816",s:["Próstata","Pedra nos rins","Vasectomia","Crianças a partir de 6 meses","Uroginecologia"]}
+ {c:"Paratinga",k:"Clivale Med",t:G,d:"Segundas, a cada 15 dias",p:350,w:"5577999201219",s:["Cistoscopia flexível","Biópsia de próstata"]},
+ {c:"Paratinga",k:"Clivale Med",t:N,d:"Consulte as datas",p:300,w:"5577999201219",s:["Pediatria geral","Prematuros (follow-up)","Teste do olhinho","Alimentação, sono e vacinas"]},
+ {c:"Serra do Ramalho",k:"Clínica Vila Rica",t:G,d:"Segundas, a cada 15 dias",p:350,w:"5577991862121"},
+ {c:"Santa Maria da Vitória",k:"Climefi",t:G,d:"Sextas à tarde, a cada 15 dias",p:350,w:"5577998413648",s:["Cistoscopia flexível","Biópsia de próstata","Vasectomia"]},
+ {c:"Santa Maria da Vitória",k:"Climefi",t:X,d:"Cirurgias particulares",w:"5577998413648",s:["Próstata","Pedra nos rins","Vasectomia","Crianças a partir de 6 meses","Hérnia e vesícula"]},
+ {c:"Cocos",k:"Climefi",t:G,d:"Sábado, 1 vez por mês",p:380,w:"5577991538953",s:["Cistoscopia flexível","Biópsia de próstata"]},
+ {c:"Santana",k:"Centro Médico Cárdenas Marin",t:G,d:"Quinta ou sexta, 1 vez por mês",p:350,w:"5577981428514",s:["Biópsia de próstata"]},
+ {c:"Serra Dourada",k:"Clínica Vilas Boas",t:G,d:"Quinta ou sexta, 1 vez por mês",p:350,w:"5577991621963",s:["Biópsia de próstata"]},
+ {c:"Correntina",k:"Climec",t:G,d:"Sextas, a cada 15 dias",p:350,w:"5577998654077",s:["Cistoscopia flexível","Biópsia de próstata"]},
+ {c:"Correntina",k:"Clínica Pedro Guerra",t:G,d:"Sexta, 1 vez por mês",p:350,w:"5577998455316"},
+ {c:"Correntina",k:"Clínica Vida e Saúde",t:G,d:"Sexta, 1 vez por mês",p:350,w:"5577998444004"},
+ {c:"Riacho de Santana",k:"Clínica Vida",t:G,d:"Quinta, 1 a 2 vezes por mês",p:350,w:"5577999515049",s:["Cistoscopia flexível"]},
+ {c:"Macaúbas",k:"Laboratório Pesquisa",t:G,d:"Datas sob consulta",p:null,w:"5577999999495",s:["Cistoscopia flexível","Biópsia de próstata"]},
+ {c:"Botuporã",k:"Laboratório MedLab",t:G,d:"Datas sob consulta",p:350,w:"5577988670018"},
+ {c:"Caetité",k:"Fundação Hospital Senhora Santana",t:X,d:"Cirurgias às quartas, a cada 15 dias",w:"5577999418816",s:["Próstata","Pedra nos rins","Vasectomia","Crianças a partir de 6 meses","Uroginecologia"]}
 ];
 const COL={uro:"var(--navy)",ped:"var(--coralf)",cir:"var(--mint)"};
 const NOME={uro:"Urologia · Dr. Gabriel",ped:"Pediatria · Dra. Narcisa",cir:"Cirurgias · Dr. Gabriel"};
@@ -162,6 +164,7 @@ const lat0=-12.42,lat1=-14.38,lon0=-44.88,lon1=-42.22,W=1000,H=730;
 const xy=([la,lo])=>[(lo-lon0)/(lon1-lon0)*W,(la-lat0)/(lat1-lat0)*H];
 let filtro="todos",sel="Bom Jesus da Lapa";
 const svg=document.getElementById("map");
+const RELEVO=`<g class="relevo" aria-hidden="true"><path class="r1" fill-rule="evenodd" d="M666 9 L659 9 L658 1 L670 1 L666 9Z M919 729 L828 729 L832 721 L829 711 L831 701 L836 701 L849 708 L855 704 L857 694 L854 691 L846 691 L830 679 L834 654 L819 639 L821 609 L825 599 L820 586 L814 583 L804 571 L804 569 L814 567 L818 564 L815 549 L818 539 L815 521 L809 516 L796 521 L784 531 L776 531 L774 529 L777 519 L777 511 L771 508 L759 508 L746 494 L749 483 L759 475 L766 478 L776 485 L778 484 L772 466 L764 455 L759 451 L746 449 L746 436 L741 424 L735 389 L726 366 L717 354 L719 339 L731 339 L736 331 L733 319 L734 291 L723 266 L724 254 L718 244 L706 234 L702 226 L708 191 L709 165 L716 176 L712 194 L726 211 L728 226 L740 249 L741 259 L751 284 L750 314 L754 338 L756 340 L764 327 L766 329 L770 346 L776 357 L784 355 L794 369 L811 377 L818 384 L824 396 L825 394 L820 371 L794 361 L793 349 L786 336 L785 324 L780 314 L785 301 L785 286 L780 276 L773 249 L768 236 L761 229 L758 209 L755 199 L758 191 L753 181 L752 171 L748 159 L756 152 L762 139 L751 131 L746 109 L748 99 L744 79 L735 51 L728 39 L728 29 L721 24 L716 16 L716 9 L720 1 L757 1 L761 9 L762 24 L773 41 L775 51 L771 66 L778 76 L779 94 L782 101 L793 114 L797 131 L806 154 L819 174 L818 196 L821 216 L819 236 L822 251 L819 261 L823 274 L826 299 L829 300 L834 288 L844 285 L845 279 L841 261 L844 257 L849 258 L858 284 L871 351 L879 379 L884 382 L889 372 L896 374 L904 368 L909 367 L919 381 L924 416 L929 418 L941 410 L949 410 L961 417 L971 416 L983 434 L999 438 L999 483 L989 485 L981 499 L986 506 L999 513 L999 577 L991 579 L983 589 L983 599 L979 611 L976 613 L969 612 L958 619 L957 624 L964 631 L964 636 L954 640 L941 641 L936 637 L929 623 L921 619 L917 621 L915 649 L918 661 L913 676 L919 682 L939 683 L944 686 L934 700 L921 699 L914 704 L914 711 L921 720 L921 729 L919 729Z M999 191 L983 166 L970 139 L970 121 L974 116 L981 115 L982 111 L976 96 L974 94 L965 91 L962 86 L959 41 L954 37 L944 41 L939 39 L942 31 L954 28 L957 24 L956 21 L944 16 L941 1 L1000 1 L999 191Z M694 124 L689 119 L691 110 L697 119 L694 124Z M999 316 L991 310 L990 301 L995 279 L994 266 L999 262 L999 316Z M999 365 L991 341 L994 337 L999 335 L999 365Z M974 415 L971 416 L968 411 L969 406 L971 405 L978 409 L974 415Z M724 729 L658 729 L650 694 L656 690 L664 691 L674 700 L704 712 L721 724 L724 729Z M959 729 L944 729 L949 723 L954 720 L958 724 L959 729Z"/><path class="r2" fill-rule="evenodd" d="M776 130 L769 124 L761 121 L759 117 L755 109 L756 99 L753 89 L758 76 L746 67 L739 49 L733 39 L734 35 L736 34 L743 39 L749 47 L754 47 L755 39 L753 26 L744 15 L736 15 L726 21 L721 16 L721 10 L726 9 L734 10 L740 1 L748 1 L756 9 L757 26 L769 41 L770 51 L764 59 L763 66 L772 76 L773 91 L777 101 L788 114 L790 119 L789 125 L779 119 L776 130Z M994 114 L991 115 L987 111 L976 88 L966 86 L964 76 L964 41 L960 31 L969 20 L974 19 L976 29 L984 31 L983 14 L978 9 L964 6 L957 1 L999 1 L999 105 L994 114Z M999 185 L976 144 L974 126 L976 122 L999 126 L999 185Z M814 347 L806 346 L801 336 L800 331 L808 326 L806 319 L799 313 L797 309 L799 284 L787 266 L786 246 L776 236 L770 216 L767 194 L760 174 L761 164 L764 158 L766 156 L771 159 L776 153 L779 153 L789 171 L794 175 L796 175 L798 171 L799 156 L811 171 L813 176 L812 196 L815 214 L812 246 L809 254 L815 276 L818 319 L814 347Z M714 231 L709 230 L706 226 L711 212 L716 216 L718 221 L718 229 L714 231Z M741 289 L734 276 L736 273 L742 279 L741 289Z M866 386 L861 385 L855 379 L846 359 L844 346 L837 341 L835 336 L838 316 L846 312 L854 301 L857 309 L853 321 L863 344 L868 381 L866 386Z M814 493 L799 486 L794 487 L789 485 L763 441 L754 432 L747 421 L734 369 L726 354 L729 349 L738 346 L741 339 L744 341 L743 354 L754 373 L756 375 L759 373 L764 362 L774 379 L779 394 L781 395 L784 394 L789 387 L797 396 L797 406 L784 418 L785 439 L793 449 L796 459 L805 464 L817 481 L818 489 L814 493Z M941 612 L939 612 L923 594 L921 563 L899 556 L884 546 L880 541 L878 531 L870 524 L868 519 L869 514 L879 510 L886 499 L906 506 L917 504 L918 499 L913 489 L914 466 L923 459 L925 431 L944 416 L949 418 L956 425 L971 429 L979 440 L999 449 L999 471 L999 477 L991 477 L984 473 L979 475 L976 479 L978 486 L970 494 L972 499 L986 516 L976 519 L973 524 L981 534 L984 542 L995 554 L986 557 L981 562 L976 561 L974 563 L974 575 L964 577 L958 581 L962 591 L961 603 L949 603 L941 612Z M861 487 L845 479 L855 469 L856 464 L831 457 L825 449 L824 442 L834 443 L839 436 L846 433 L856 434 L866 442 L869 442 L874 435 L877 436 L888 456 L889 469 L881 477 L861 487Z M886 729 L861 729 L866 706 L875 696 L874 689 L877 681 L874 671 L875 661 L874 658 L868 666 L861 668 L851 666 L847 661 L845 636 L847 626 L854 619 L864 621 L854 603 L849 603 L844 599 L832 571 L832 564 L825 554 L834 503 L847 514 L853 526 L855 539 L859 546 L866 541 L869 542 L874 549 L885 554 L889 564 L901 566 L910 589 L909 596 L899 601 L896 606 L898 614 L908 624 L911 634 L905 661 L897 676 L898 684 L890 689 L884 696 L892 711 L886 729Z M716 729 L667 729 L663 719 L664 709 L659 697 L664 698 L671 705 L699 714 L719 729 L716 729Z"/><path class="r3" fill-rule="evenodd" d="M996 7 L991 8 L980 1 L999 1 L996 7Z M986 92 L979 79 L969 75 L969 51 L971 49 L975 59 L989 76 L989 86 L986 92Z M999 176 L993 169 L991 156 L982 146 L982 129 L986 129 L999 135 L999 176Z M796 227 L784 221 L780 214 L779 204 L789 194 L797 206 L798 221 L796 227Z M771 430 L759 424 L754 416 L756 409 L764 403 L771 406 L776 411 L775 424 L771 430Z M956 509 L953 506 L948 484 L943 476 L943 464 L949 456 L961 457 L962 459 L959 464 L962 479 L956 489 L958 506 L956 509Z M896 662 L891 663 L890 661 L895 636 L889 629 L891 622 L900 626 L904 631 L900 656 L896 662Z M709 729 L701 729 L701 725 L711 729 L709 729Z"/></g>`;
 const rio=[[-14.40,-43.80],[-14.05,-43.70],[-13.75,-43.55],[-13.50,-43.47],[-13.255,-43.435],[-12.98,-43.36],[-12.70,-43.205],[-12.40,-43.21]];
 const path=rio.map((p,i)=>{const[x,y]=xy(p);return(i?"L":"M")+x.toFixed(1)+" "+y.toFixed(1)}).join(" ");
 const cidades=Object.keys(C);
@@ -182,7 +185,9 @@ function pins(){
 }
 function draw(){
  const[mx,my]=xy([-14.36,-43.30]);
- svg.innerHTML=`<path d="${path}" fill="none" stroke="var(--blue)" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+ svg.innerHTML=`${RELEVO}
+ <text class="serra-lbl" x="905" y="420" text-anchor="middle" transform="rotate(-78 905 420)">SERRA DO ESPINHAÇO</text>
+ <path d="${path}" fill="none" stroke="var(--blue)" stroke-width="7" stroke-linecap="round" opacity=".55"/>
  <text x="${xy([-13.95,-43.62])[0]}" y="${xy([-13.95,-43.62])[1]}" transform="rotate(-62 ${xy([-13.95,-43.62])[0]} ${xy([-13.95,-43.62])[1]})" style="font:italic 600 14px Inter,sans-serif;fill:var(--blue)">Rio São Francisco</text>
  ${pins()}
  <g transform="translate(${W-230} ${H-44})"><rect width="214" height="32" rx="16" fill="var(--card)" stroke="var(--line)"/>
