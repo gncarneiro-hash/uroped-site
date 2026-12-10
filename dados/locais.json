@@ -1,5 +1,5 @@
 {
-  "_sobre": "Dados de atendimento do site Uroped. Campos null = pendente (mostrar placeholder, nunca inventar). Atualizado em 2026-11-21.",
+  "_sobre": "Dados de atendimento do site Uroped. Campos null = pendente (mostrar placeholder, nunca inventar). Datas em agenda.proximas = SOMENTE eventos marcados com a cor Tomate no Google Agenda do Dr. Gabriel; nenhuma outra data é confirmada. Atualizado em 2026-12-10.",
   "medicos": [
     {
       "id": "gabriel",
@@ -154,15 +154,24 @@
       "agenda": {
         "padrao": "Toda terça e quinta",
         "proximas": [
-          "2026-12-08",
           "2026-12-10",
           "2026-12-15",
-          "2026-12-17"
+          "2026-12-17",
+          "2026-12-22",
+          "2026-12-24",
+          "2026-12-29",
+          "2026-12-31",
+          "2027-01-05",
+          "2027-01-07",
+          "2027-01-12",
+          "2027-01-14",
+          "2027-01-19"
         ],
         "fonte": "Google Agenda do Dr. Gabriel, padrão confirmado por ele em 21/11/2026",
         "confirmado": true,
         "nivel": "fixo",
-        "destaque": true
+        "destaque": true,
+        "fonte_datas": "Somente eventos cor Tomate no Google Agenda do Dr. Gabriel (sincronizado em 10/12/2026)"
       },
       "whatsapp": {
         "exibicao": "(77) 99804-9628",
@@ -185,13 +194,13 @@
       "agenda": {
         "padrao": "Segunda-feira, a cada 15 dias",
         "proximas": [
-          "2026-12-07",
           "2026-12-21"
         ],
         "fonte": "Google Agenda do Dr. Gabriel, padrão confirmado por ele em 21/11/2026",
         "confirmado": true,
         "nivel": "fixo",
-        "destaque": true
+        "destaque": true,
+        "fonte_datas": "Somente eventos cor Tomate no Google Agenda do Dr. Gabriel (sincronizado em 10/12/2026)"
       },
       "whatsapp": {
         "exibicao": "(77) 99198-0895",
@@ -213,13 +222,13 @@
       "agenda": {
         "padrao": "Segunda-feira, a cada 15 dias",
         "proximas": [
-          "2026-12-14",
-          "2026-12-28"
+          "2026-12-14"
         ],
         "fonte": "Google Agenda do Dr. Gabriel, padrão confirmado por ele em 21/11/2026",
         "confirmado": true,
         "nivel": "fixo",
-        "destaque": true
+        "destaque": true,
+        "fonte_datas": "Somente eventos cor Tomate no Google Agenda do Dr. Gabriel (sincronizado em 10/12/2026)"
       },
       "logo": "logos/clinicas/clivale-med-paratinga.jpg",
       "whatsapp": {
@@ -244,13 +253,14 @@
       "agenda": {
         "padrao": "Segunda-feira, a cada 15 dias (mesmo dia da Vila Rica da Lapa)",
         "proximas": [
-          "2026-12-07",
+          "2026-12-10",
           "2026-12-21"
         ],
         "fonte": "Google Agenda do Dr. Gabriel, padrão confirmado por ele em 21/11/2026",
         "confirmado": true,
         "nivel": "fixo",
-        "destaque": true
+        "destaque": true,
+        "fonte_datas": "Somente eventos cor Tomate no Google Agenda do Dr. Gabriel (sincronizado em 10/12/2026)"
       },
       "logo": "logos/clinicas/vila-rica.jpg",
       "whatsapp": {
@@ -271,12 +281,16 @@
         "padrao": "Sexta-feira à tarde, a cada 15 dias",
         "proximas": [
           "2026-12-11",
-          "2026-12-25"
+          "2026-12-23"
         ],
         "fonte": "Google Agenda do Dr. Gabriel, padrão confirmado por ele em 21/11/2026",
         "confirmado": true,
         "nivel": "fixo",
-        "destaque": true
+        "destaque": true,
+        "turnos": {
+          "2026-12-23": "tarde"
+        },
+        "fonte_datas": "Somente eventos cor Tomate no Google Agenda do Dr. Gabriel (sincronizado em 10/12/2026)"
       },
       "logo": "logos/clinicas/climefi-santa-maria-da-vitoria.jpg",
       "whatsapp": {
@@ -301,13 +315,12 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica%20Climefi%20Especialidades%2C%20Rua%20Pres.%20Juscelino%20Kubitschek%20%E2%80%93%20Cocos%2C%20Cocos%20-%20BA",
       "agenda": {
         "padrao": "Sábado, 1 vez por mês",
-        "proximas": [
-          "2026-12-05"
-        ],
+        "proximas": [],
         "fonte": "Google Agenda do Dr. Gabriel, padrão confirmado por ele em 21/11/2026",
         "confirmado": true,
         "nivel": "mensal",
-        "destaque": true
+        "destaque": true,
+        "fonte_datas": "Somente eventos cor Tomate no Google Agenda do Dr. Gabriel (sincronizado em 10/12/2026)"
       },
       "logo": "logos/clinicas/climefi-especialidades-cocos.jpg",
       "whatsapp": {
@@ -331,11 +344,17 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Centro%20M%C3%A9dico%20C%C3%A1rdenas%20Mar%C3%ADn%2C%20Rua%20Presidente%20Vargas%2C%2063-A%20%E2%80%93%20Centro%2C%20CEP%2047700-000%2C%20Santana%20-%20BA",
       "agenda": {
         "padrao": "Quinta ou sexta, cerca de 1 vez por mês (mesmo dia de Serra Dourada)",
-        "proximas": [],
+        "proximas": [
+          "2026-12-23"
+        ],
         "fonte": "Google Agenda do Dr. Gabriel, padrão confirmado por ele em 21/11/2026",
         "confirmado": true,
         "nivel": "mensal",
-        "destaque": true
+        "destaque": true,
+        "turnos": {
+          "2026-12-23": "manhã"
+        },
+        "fonte_datas": "Somente eventos cor Tomate no Google Agenda do Dr. Gabriel (sincronizado em 10/12/2026)"
       },
       "logo": "logos/clinicas/cardenas-marin-santana.jpg",
       "whatsapp": {
@@ -358,11 +377,17 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica%20Vilas%20Boas%20Serra%20Dourada%20BA",
       "agenda": {
         "padrao": "Quinta ou sexta, cerca de 1 vez por mês (mesmo dia de Santana)",
-        "proximas": [],
+        "proximas": [
+          "2026-12-28"
+        ],
         "fonte": "Google Agenda do Dr. Gabriel, padrão confirmado por ele em 21/11/2026",
         "confirmado": true,
         "nivel": "mensal",
-        "destaque": true
+        "destaque": true,
+        "turnos": {
+          "2026-12-28": "manhã"
+        },
+        "fonte_datas": "Somente eventos cor Tomate no Google Agenda do Dr. Gabriel (sincronizado em 10/12/2026)"
       },
       "logo": "logos/clinicas/vilas-boas-serra-dourada.jpg",
       "whatsapp": {
@@ -388,12 +413,17 @@
       "agenda": {
         "padrao": "Sexta-feira, a cada 15 dias",
         "proximas": [
-          "2026-12-18"
+          "2026-12-17",
+          "2026-12-28"
         ],
         "fonte": "Google Agenda do Dr. Gabriel, padrão confirmado por ele em 21/11/2026",
         "confirmado": true,
         "nivel": "fixo",
-        "destaque": true
+        "destaque": true,
+        "turnos": {
+          "2026-12-17": "a partir das 14h"
+        },
+        "fonte_datas": "Somente eventos cor Tomate no Google Agenda do Dr. Gabriel (sincronizado em 10/12/2026)"
       },
       "logo": "logos/clinicas/climec-correntina.jpg",
       "whatsapp": {
@@ -422,7 +452,11 @@
         "fonte": "Google Agenda do Dr. Gabriel, padrão confirmado por ele em 21/11/2026",
         "confirmado": true,
         "nivel": "mensal",
-        "destaque": true
+        "destaque": true,
+        "turnos": {
+          "2026-12-11": "a partir das 8h"
+        },
+        "fonte_datas": "Somente eventos cor Tomate no Google Agenda do Dr. Gabriel (sincronizado em 10/12/2026)"
       },
       "_obs": "atendimento confirmado em 21/11",
       "logo": "logos/clinicas/pedro-guerra-correntina.jpg",
@@ -447,7 +481,8 @@
         "fonte": "Google Agenda do Dr. Gabriel, padrão confirmado por ele em 21/11/2026",
         "confirmado": true,
         "nivel": "mensal",
-        "destaque": true
+        "destaque": true,
+        "fonte_datas": "Somente eventos cor Tomate no Google Agenda do Dr. Gabriel (sincronizado em 10/12/2026)"
       },
       "_obs": "atendimento confirmado em 21/11",
       "logo": "logos/clinicas/vida-e-saude-correntina.jpg",
@@ -465,11 +500,17 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica%20Vida%2C%20Rua%20Godofredo%20Guedes%2C%20351%20%E2%80%93%20T%C3%A9rreo%2C%20Centro%2C%20CEP%2046470-000%2C%20Riacho%20de%20Santana%20-%20BA",
       "agenda": {
         "padrao": "Geralmente quinta-feira, 1 a 2 vezes por mês",
-        "proximas": [],
+        "proximas": [
+          "2026-12-30"
+        ],
         "fonte": "Google Agenda do Dr. Gabriel, padrão confirmado por ele em 21/11/2026",
         "confirmado": true,
         "nivel": "mensal",
-        "destaque": true
+        "destaque": true,
+        "turnos": {
+          "2026-12-30": "manhã"
+        },
+        "fonte_datas": "Somente eventos cor Tomate no Google Agenda do Dr. Gabriel (sincronizado em 10/12/2026)"
       },
       "endereco_fonte": "cadastro CNES via bula.com.br (a confirmar)",
       "logo": "logos/clinicas/clinica-vida-riacho-de-santana.jpg",
@@ -497,7 +538,8 @@
         ],
         "fonte": "Google Agenda do Dr. Gabriel (set/2026–jan/2027), padrão inferido — confirmar",
         "nivel": "eventual",
-        "exibir_como": "Datas sob consulta"
+        "exibir_como": "Datas sob consulta",
+        "fonte_datas": "Somente eventos cor Tomate no Google Agenda do Dr. Gabriel (sincronizado em 10/12/2026)"
       },
       "frequencia": "eventual",
       "logo": "logos/clinicas/laboratorio-pesquisa.jpg",
@@ -528,7 +570,8 @@
         "proximas": [],
         "fonte": "Google Agenda do Dr. Gabriel (set/2026–jan/2027), padrão inferido — confirmar",
         "nivel": "eventual",
-        "exibir_como": "Datas sob consulta"
+        "exibir_como": "Datas sob consulta",
+        "fonte_datas": "Somente eventos cor Tomate no Google Agenda do Dr. Gabriel (sincronizado em 10/12/2026)"
       },
       "frequencia": "eventual",
       "logo": "logos/clinicas/medlab-botupora.jpg",
@@ -554,12 +597,16 @@
         "padrao": "Cirurgias às quartas, a cada 15 dias",
         "proximas": [
           "2026-12-16",
-          "2026-12-30"
+          "2027-01-06"
         ],
         "fonte": "Google Agenda do Dr. Gabriel, padrão confirmado por ele em 21/11/2026",
         "confirmado": true,
         "nivel": "fixo",
-        "destaque": true
+        "destaque": true,
+        "turnos": {
+          "2026-12-16": "manhã"
+        },
+        "fonte_datas": "Somente eventos cor Tomate no Google Agenda do Dr. Gabriel (sincronizado em 10/12/2026)"
       },
       "logo": "logos/clinicas/hospital-senhora-santana-caetite.jpg",
       "whatsapp": {
