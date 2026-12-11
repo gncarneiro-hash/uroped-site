@@ -276,6 +276,15 @@
           <p class="fc-cred">Todas as fotos desta seção são de autoria do Dr. Gabriel Carneiro.</p>
         </div>
       </div>
+      <div class="fc-rosa">
+        <p class="fc-nota">O Dr. Gabriel é admirador de Guimarães Rosa, antes de tudo pela prosa, que reinventou a língua do sertão. Mas também por afinidade: Rosa foi médico do interior e gostava de percorrer o sertão a cavalo, junto com tropeiros e vaqueiros.</p>
+        <details>
+          <summary>Quem foi João Guimarães Rosa</summary>
+          <p>João Guimarães Rosa (1908–1967) nasceu em Cordisburgo, Minas Gerais. Formado em Medicina em Belo Horizonte, clinicou no interior mineiro, em Itaguara, onde visitava pacientes a cavalo. Atuou como médico voluntário na Revolução Constitucionalista de 1932 e depois como oficial médico em Barbacena.</p>
+          <p>Em 1934 ingressou na carreira diplomática, que o levou à Alemanha, à Colômbia e à França, sem nunca se afastar do sertão como tema. Estreou em livro com <em>Sagarana</em> (1946). Em maio de 1952, acompanhou uma boiada pelos gerais de Minas, com vaqueiros como o célebre Manuelzão, anotando paisagens, falas e histórias em cadernetas.</p>
+          <p>Dessa vivência nasceram <em>Corpo de Baile</em> e <em>Grande Sertão: Veredas</em>, ambos de 1956, este último considerado um dos maiores romances da literatura brasileira. Publicou ainda <em>Primeiras Estórias</em> (1962). Eleito para a Academia Brasileira de Letras, tomou posse em novembro de 1967 e morreu três dias depois, no Rio de Janeiro.</p>
+        </details>
+      </div>
       <div class="fc-grade">
         <figure><picture><source srcset="fotos/paisagens/serra-amanhecer.webp" type="image/webp"><img src="fotos/paisagens/serra-amanhecer.jpg" alt="Serra rochosa iluminada pelo sol da manhã" width="1400" height="934" loading="lazy"></picture></figure>
         <figure><picture><source srcset="fotos/paisagens/caatinga-encosta.webp" type="image/webp"><img src="fotos/paisagens/caatinga-encosta.jpg" alt="Encosta de caatinga na seca, com árvores sem folhas e cactos" width="1400" height="934" loading="lazy"></picture></figure>
@@ -297,6 +306,11 @@
     .fc-abertura blockquote{margin:0;font-family:var(--font-heading);font-size:clamp(22px,3.4vw,36px);font-weight:700;line-height:1.2}
     .fc-abertura cite{display:block;margin-top:6px;font-style:normal;font-size:14px;opacity:.9}
     @media (max-width:720px){.fc-abertura{aspect-ratio:4/5}.fc-abertura figcaption{padding:40px 20px 18px}}
+    .fc-rosa{max-width:760px;margin:0 auto 32px;padding:22px 26px;background:var(--bg-white);border:1px solid var(--border-light);border-radius:var(--radius-md)}
+    .fc-rosa p{color:var(--text-body);line-height:1.7;margin:0 0 12px}
+    .fc-nota{font-style:italic}
+    .fc-rosa summary{cursor:pointer;font-weight:700;color:var(--primary);font-family:var(--font-heading)}
+    .fc-rosa details[open] summary{margin-bottom:12px}
     .fc-grade{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
     .fc-grade figure{margin:0;overflow:hidden;border-radius:var(--radius-md);aspect-ratio:3/2}
     .fc-grade img{width:100%;height:100%;object-fit:cover;display:block}
