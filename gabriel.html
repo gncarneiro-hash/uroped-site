@@ -254,6 +254,47 @@
     </div>
   </section>
 
+  <!-- Fora do consultório: fotografia autoral -->
+  <section id="fora-do-consultorio" class="section-pad-alt">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-pretitle">Fora do consultório</span>
+        <h2 class="section-main-title">Montanhista e fotógrafo</h2>
+      </div>
+      <div class="fc-intro">
+        <picture>
+          <source srcset="fotos/paisagens/dr-gabriel-cume.webp" type="image/webp">
+          <img src="fotos/paisagens/dr-gabriel-cume.jpg" alt="Dr. Gabriel no cume de uma montanha nevada, acima das nuvens" width="787" height="1400" loading="lazy">
+        </picture>
+        <div>
+          <p>Quando não está no consultório ou no centro cirúrgico, o Dr. Gabriel está nas serras. Montanhista e fotógrafo, registra as paisagens do sertão baiano e das montanhas por onde passa.</p>
+          <p>Sócio do Instituto Geográfico e Histórico da Bahia (IGHB), cultiva também o interesse pela história e pela geografia da região onde atende.</p>
+          <p class="fc-cred">Todas as fotos desta seção são de autoria do Dr. Gabriel Carneiro.</p>
+        </div>
+      </div>
+      <div class="fc-grade">
+        <figure class="fc-larga"><picture><source srcset="fotos/paisagens/serra-amanhecer.webp" type="image/webp"><img src="fotos/paisagens/serra-amanhecer.jpg" alt="Serra rochosa iluminada pelo sol da manhã" width="1400" height="934" loading="lazy"></picture></figure>
+        <figure><picture><source srcset="fotos/paisagens/caatinga-encosta.webp" type="image/webp"><img src="fotos/paisagens/caatinga-encosta.jpg" alt="Encosta de caatinga na seca, com árvores sem folhas e cactos" width="1400" height="934" loading="lazy"></picture></figure>
+        <figure><picture><source srcset="fotos/paisagens/canion-paredao.webp" type="image/webp"><img src="fotos/paisagens/canion-paredao.jpg" alt="Paredão rochoso com fenda e mata verde ao pé da serra" width="1400" height="934" loading="lazy"></picture></figure>
+        <figure><picture><source srcset="fotos/paisagens/serra-fotografo.webp" type="image/webp"><img src="fotos/paisagens/serra-fotografo.jpg" alt="Fotógrafo no alto de rochas, com serras ao fundo ao amanhecer" width="1400" height="934" loading="lazy"></picture></figure>
+        <figure><picture><source srcset="fotos/paisagens/arvore-seca.webp" type="image/webp"><img src="fotos/paisagens/arvore-seca.jpg" alt="Copa de árvore da caatinga sem folhas contra o céu" width="1400" height="934" loading="lazy"></picture></figure>
+        <figure><picture><source srcset="fotos/paisagens/cratera-nuvens.webp" type="image/webp"><img src="fotos/paisagens/cratera-nuvens.jpg" alt="Cratera nevada acima de um mar de nuvens, com outro pico ao fundo" width="1050" height="1400" loading="lazy"></picture></figure>
+        <figure><picture><source srcset="fotos/paisagens/montanha-noite.webp" type="image/webp"><img src="fotos/paisagens/montanha-noite.jpg" alt="Montanha nevada sob o céu estrelado à noite" width="1400" height="1400" loading="lazy"></picture></figure>
+      </div>
+    </div>
+  </section>
+  <style>
+    .fc-intro{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:28px;align-items:center;max-width:900px;margin:0 auto 32px}
+    .fc-intro img{width:100%;height:auto;max-height:420px;object-fit:cover;object-position:center 30%;border-radius:var(--radius-lg);display:block}
+    .fc-intro p{color:var(--text-body);line-height:1.7;margin:0 0 12px}
+    .fc-cred{font-size:13px;color:var(--text-muted)!important}
+    .fc-grade{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .fc-grade figure{margin:0;overflow:hidden;border-radius:var(--radius-md);aspect-ratio:3/2}
+    .fc-grade .fc-larga{grid-column:1/-1;aspect-ratio:21/9}
+    .fc-grade img{width:100%;height:100%;object-fit:cover;display:block}
+    @media (max-width:720px){.fc-intro{grid-template-columns:1fr}.fc-intro picture{max-width:240px;margin:0 auto}.fc-grade{grid-template-columns:1fr 1fr}.fc-grade .fc-larga{aspect-ratio:3/2}}
+  </style>
+
   <!-- Rodapé -->
   <footer class="footer-corporate">
     <div class="container">
