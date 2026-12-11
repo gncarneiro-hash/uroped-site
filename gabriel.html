@@ -261,6 +261,10 @@
         <span class="section-pretitle">Fora do consultório</span>
         <h2 class="section-main-title">Montanhista e fotógrafo</h2>
       </div>
+      <figure class="fc-abertura">
+        <picture><source srcset="fotos/paisagens/arvore-seca.webp" type="image/webp"><img src="fotos/paisagens/arvore-seca.jpg" alt="Copa de árvore da caatinga sem folhas contra o céu" width="1400" height="934" loading="lazy"></picture>
+        <figcaption><blockquote>“O sertão é do tamanho do mundo.”</blockquote><cite>João Guimarães Rosa, <em>Grande Sertão: Veredas</em></cite></figcaption>
+      </figure>
       <div class="fc-intro">
         <picture>
           <source srcset="fotos/paisagens/dr-gabriel-cume.webp" type="image/webp">
@@ -273,11 +277,10 @@
         </div>
       </div>
       <div class="fc-grade">
-        <figure class="fc-larga"><picture><source srcset="fotos/paisagens/serra-amanhecer.webp" type="image/webp"><img src="fotos/paisagens/serra-amanhecer.jpg" alt="Serra rochosa iluminada pelo sol da manhã" width="1400" height="934" loading="lazy"></picture></figure>
+        <figure><picture><source srcset="fotos/paisagens/serra-amanhecer.webp" type="image/webp"><img src="fotos/paisagens/serra-amanhecer.jpg" alt="Serra rochosa iluminada pelo sol da manhã" width="1400" height="934" loading="lazy"></picture></figure>
         <figure><picture><source srcset="fotos/paisagens/caatinga-encosta.webp" type="image/webp"><img src="fotos/paisagens/caatinga-encosta.jpg" alt="Encosta de caatinga na seca, com árvores sem folhas e cactos" width="1400" height="934" loading="lazy"></picture></figure>
         <figure><picture><source srcset="fotos/paisagens/canion-paredao.webp" type="image/webp"><img src="fotos/paisagens/canion-paredao.jpg" alt="Paredão rochoso com fenda e mata verde ao pé da serra" width="1400" height="934" loading="lazy"></picture></figure>
         <figure><picture><source srcset="fotos/paisagens/serra-fotografo.webp" type="image/webp"><img src="fotos/paisagens/serra-fotografo.jpg" alt="Fotógrafo no alto de rochas, com serras ao fundo ao amanhecer" width="1400" height="934" loading="lazy"></picture></figure>
-        <figure><picture><source srcset="fotos/paisagens/arvore-seca.webp" type="image/webp"><img src="fotos/paisagens/arvore-seca.jpg" alt="Copa de árvore da caatinga sem folhas contra o céu" width="1400" height="934" loading="lazy"></picture></figure>
         <figure><picture><source srcset="fotos/paisagens/cratera-nuvens.webp" type="image/webp"><img src="fotos/paisagens/cratera-nuvens.jpg" alt="Cratera nevada acima de um mar de nuvens, com outro pico ao fundo" width="1050" height="1400" loading="lazy"></picture></figure>
         <figure><picture><source srcset="fotos/paisagens/montanha-noite.webp" type="image/webp"><img src="fotos/paisagens/montanha-noite.jpg" alt="Montanha nevada sob o céu estrelado à noite" width="1400" height="1400" loading="lazy"></picture></figure>
       </div>
@@ -288,11 +291,16 @@
     .fc-intro img{width:100%;height:auto;max-height:420px;object-fit:cover;object-position:center 30%;border-radius:var(--radius-lg);display:block}
     .fc-intro p{color:var(--text-body);line-height:1.7;margin:0 0 12px}
     .fc-cred{font-size:13px;color:var(--text-muted)!important}
+    .fc-abertura{position:relative;margin:0 0 32px;border-radius:var(--radius-lg);overflow:hidden;aspect-ratio:21/9}
+    .fc-abertura img{width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block}
+    .fc-abertura figcaption{position:absolute;left:0;right:0;bottom:0;padding:48px 32px 24px;background:linear-gradient(transparent,rgba(7,30,36,.78));color:#fff}
+    .fc-abertura blockquote{margin:0;font-family:var(--font-heading);font-size:clamp(22px,3.4vw,36px);font-weight:700;line-height:1.2}
+    .fc-abertura cite{display:block;margin-top:6px;font-style:normal;font-size:14px;opacity:.9}
+    @media (max-width:720px){.fc-abertura{aspect-ratio:4/5}.fc-abertura figcaption{padding:40px 20px 18px}}
     .fc-grade{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
     .fc-grade figure{margin:0;overflow:hidden;border-radius:var(--radius-md);aspect-ratio:3/2}
-    .fc-grade .fc-larga{grid-column:1/-1;aspect-ratio:21/9}
     .fc-grade img{width:100%;height:100%;object-fit:cover;display:block}
-    @media (max-width:720px){.fc-intro{grid-template-columns:1fr}.fc-intro picture{max-width:240px;margin:0 auto}.fc-grade{grid-template-columns:1fr 1fr}.fc-grade .fc-larga{aspect-ratio:3/2}}
+    @media (max-width:720px){.fc-intro{grid-template-columns:1fr}.fc-intro picture{max-width:240px;margin:0 auto}.fc-grade{grid-template-columns:1fr 1fr}}
   </style>
 
   <!-- Rodapé -->
