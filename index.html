@@ -14,6 +14,12 @@
   <script src="js/natal.js"></script>
   <link rel="stylesheet" href="css/faq.css">
   <script src="js/conversao.js" defer></script>
+  <style>
+    .hero-morro{background-color:#0B5563;background-image:linear-gradient(100deg,rgba(7,46,54,.92) 0%,rgba(9,71,84,.82) 45%,rgba(11,85,99,.45) 100%),url("fotos/paisagens/morro-lapa-rio.jpg");background-image:linear-gradient(100deg,rgba(7,46,54,.92) 0%,rgba(9,71,84,.82) 45%,rgba(11,85,99,.45) 100%),image-set(url("fotos/paisagens/morro-lapa-rio.webp") type("image/webp"),url("fotos/paisagens/morro-lapa-rio.jpg") type("image/jpeg"));background-size:cover;background-position:center 40%}
+    .hero-morro::after{display:none}
+    .hero-credito{position:absolute;right:16px;bottom:8px;margin:0;font-size:11px;color:rgba(255,255,255,.7);max-width:60%;text-align:right}
+    @media (max-width:899px){.hero-morro{background-image:linear-gradient(180deg,rgba(7,46,54,.88) 0%,rgba(9,71,84,.80) 60%,rgba(7,46,54,.92) 100%),url("fotos/paisagens/morro-lapa-rio.jpg");background-image:linear-gradient(180deg,rgba(7,46,54,.88) 0%,rgba(9,71,84,.80) 60%,rgba(7,46,54,.92) 100%),image-set(url("fotos/paisagens/morro-lapa-rio.webp") type("image/webp"),url("fotos/paisagens/morro-lapa-rio.jpg") type("image/jpeg"))}.hero-credito{position:static;max-width:none;text-align:left;padding:18px 20px 0}}
+  </style>
 </head>
 <body>
 
@@ -62,7 +68,7 @@
   </header>
 
   <!-- 3. Hero Section (Inspirado no padrão Urolaser) -->
-  <section class="hero-wrapper">
+  <section class="hero-wrapper hero-morro">
     <div class="container hero-grid">
       <div>
         <div class="hero-tag">
@@ -122,6 +128,7 @@
         </div>
       </div>
     </div>
+    <p class="hero-credito">Foto de fundo: paredão do morro do Bom Jesus da Lapa visto do rio São Francisco, por Dr. Gabriel Carneiro.</p>
   </section>
 
   <!-- 4. Quatro Pilares de Excelência (Diferenciais Uroped) -->
