@@ -1,0 +1,10 @@
+.uropod-box{background:linear-gradient(135deg,#073B45 0%,#0B5563 60%,#178396 100%);color:#fff;border-radius:18px;padding:28px 26px;display:flex;flex-direction:column;gap:12px;box-shadow:0 10px 30px rgba(7,59,69,.18)}
+.uropod-box .uropod-tag{display:inline-block;align-self:flex-start;background:rgba(255,255,255,.14);color:#D6F1F5;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.uropod-box h2,.uropod-box h3{color:#fff;margin:0;font-family:Manrope,Inter,sans-serif;font-size:24px}
+.uropod-box p{color:#E3F3F5;margin:0;line-height:1.6;font-size:15.5px}
+.uropod-box .uropod-lojas{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.uropod-box .uropod-loja{display:inline-flex;align-items:center;gap:10px;background:#000;color:#fff;text-decoration:none;border-radius:10px;padding:9px 16px;border:1px solid rgba(255,255,255,.25);min-width:180px}
+.uropod-box .uropod-loja:hover{background:#111;border-color:#fff}
+.uropod-box .uropod-loja small{display:block;font-size:11px;opacity:.85;line-height:1.1}
+.uropod-box .uropod-loja strong{display:block;font-size:17px;line-height:1.2;font-weight:600}
+.uropod-box .uropod-aviso{font-size:13px;color:#B9DDE2}
