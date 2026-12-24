@@ -1,0 +1,118 @@
+{
+  "_sobre": "Clínicas, laboratórios e farmácias parceiros da Uroped, extraídos da seção de parceiros do site (index.html). São estabelecimentos independentes: agenda, valores e preparos são deles.",
+  "categorias": [
+    {
+      "categoria": "Tomografia",
+      "parceiros": [
+        {
+          "cidade": "Bom Jesus da Lapa",
+          "nome": "Clínica Vila Rica",
+          "detalhes": "Av. Manoel Novaes, 948 – Centro | WhatsApp: (77) 99198-0895 | Fixo: (77) 3481-3037",
+          "whatsapp_wa": "5577991980895"
+        },
+        {
+          "cidade": "Santa Maria da Vitória",
+          "nome": "Climefi",
+          "detalhes": "Rua Teixeira de Freitas, 1029 – Centro | WhatsApp: (77) 99841-3648 | Fixo: (77) 3483-2132",
+          "whatsapp_wa": "5577998413648"
+        }
+      ]
+    },
+    {
+      "categoria": "Colonoscopia",
+      "parceiros": [
+        {
+          "cidade": "Bom Jesus da Lapa",
+          "nome": "Clínica Vila Rica",
+          "detalhes": "Av. Manoel Novaes, 948 – Centro | WhatsApp: (77) 99198-0895 | Fixo: (77) 3481-3037",
+          "whatsapp_wa": "5577991980895"
+        },
+        {
+          "cidade": "Bom Jesus da Lapa",
+          "nome": "Clínica de Olhos Bom Jesus e Especialidades",
+          "detalhes": "Rua Santa Luzia, 418 – São Miguel | WhatsApp: (77) 99133-0371 | Fixo: (77) 3481-2354",
+          "whatsapp_wa": "5577991330371"
+        },
+        {
+          "cidade": "Santa Maria da Vitória",
+          "nome": "Climefi",
+          "detalhes": "Rua Teixeira de Freitas, 1029 – Centro | WhatsApp: (77) 99841-3648 | Fixo: (77) 3483-2132",
+          "whatsapp_wa": "5577998413648"
+        }
+      ]
+    },
+    {
+      "categoria": "Ressonância multiparamétrica da próstata",
+      "parceiros": [
+        {
+          "cidade": "Barreiras",
+          "nome": "CDI – Centro de Diagnóstico por Imagem",
+          "detalhes": "Rua 19 de Maio, 187 – Centro | WhatsApp: (77) 99978-3843 | Central: (77) 3613-9200",
+          "whatsapp_wa": "5577999783843"
+        },
+        {
+          "cidade": "Barreiras",
+          "nome": "Cotefi",
+          "detalhes": "Rua Ruy Barbosa, 833 – Vila Regina | WhatsApp: (77) 99848-2000 | Fixo: (77) 3613-8500",
+          "whatsapp_wa": "5577998482000"
+        }
+      ]
+    },
+    {
+      "categoria": "Cintilografia",
+      "parceiros": [
+        {
+          "cidade": "Guanambi",
+          "nome": "Clínica Photon – Medicina Nuclear",
+          "detalhes": "Av. Beneval Boa Sorte, 741 – Aeroporto Velho | WhatsApp: (77) 98849-4067 | Fixo: (77) 3451-1464",
+          "whatsapp_wa": "5577988494067"
+        },
+        {
+          "cidade": "Barreiras",
+          "nome": "Átomos – Centro Avançado de Medicina Nuclear",
+          "detalhes": "Rua 19 de Maio, 208 – Centro | Telefone: (77) 3612-7021",
+          "link": "tel:+557736127021"
+        }
+      ]
+    },
+    {
+      "categoria": "Anatomia patológica (biópsias) e citopatologia",
+      "parceiros": [
+        {
+          "cidade": "Feira de Santana",
+          "nome": "CEDAPI – Centro Diagnóstico Pires",
+          "detalhes": "Av. Maria Quitéria, 1651 – Centro | WhatsApp/Fixo: (75) 3223-5029 | Fixo: (75) 3223-5137 | Seg. a sex., 7h–18h · sáb., 7h30–11h30",
+          "whatsapp_wa": "557532235029"
+        }
+      ]
+    },
+    {
+      "categoria": "Farmácias de manipulação",
+      "parceiros": [
+        {
+          "cidade": "Bom Jesus da Lapa",
+          "nome": "ArtMagistral Farmácia de Manipulação",
+          "detalhes": "Av. Dr. Manoel Novaes, 468 – Centro (próximo ao Camelódromo) | WhatsApp: (77) 99186-2100 | Seg. a sex., 7h30–18h30 · sáb., 7h30–13h",
+          "whatsapp_wa": "5577991862100"
+        },
+        {
+          "cidade": "São Caetano do Sul (SP) · envio para todo o Brasil",
+          "nome": "Flukka Pharma",
+          "detalhes": "R. Piauí, 627 – Santo Antônio, São Caetano do Sul – SP | Telefone: (11) 4121-9849 | Seg. a qui., 8h–18h · sex., 8h–17h",
+          "link": "https://www.flukka.com.br/"
+        }
+      ]
+    },
+    {
+      "categoria": "Oncologia clínica",
+      "parceiros": [
+        {
+          "cidade": "Caetité",
+          "nome": "CECOM – Centro Oncológico e Multiprofissional",
+          "detalhes": "R. Dom Alberto Guimarães Resende, 131 – Centro | Oncologia clínica e atendimento multiprofissional",
+          "link": "https://www.instagram.com/cecom_oficial/"
+        }
+      ]
+    }
+  ]
+}

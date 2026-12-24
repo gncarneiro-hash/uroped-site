@@ -38,12 +38,13 @@ async function lerAsset(env, request, caminho, tipo = "json") {
 export async function montarSistema(env, request) {
   if (cache.system && Date.now() - cache.at < 10 * 60 * 1000) return cache.system;
 
-  const [instrucoes, locais, precos, preparos, faq] = await Promise.all([
+  const [instrucoes, locais, precos, preparos, faq, parceiros] = await Promise.all([
     lerAsset(env, request, "/assistente/instrucoes.md", "text"),
     lerAsset(env, request, "/dados/locais.json"),
     lerAsset(env, request, "/dados/precos.json"),
     lerAsset(env, request, "/dados/preparos.json"),
     lerAsset(env, request, "/dados/orientacoes-faq.json"),
+    lerAsset(env, request, "/dados/parceiros.json"),
   ]);
 
   // Só preparos aprovados pelo médico
@@ -72,6 +73,8 @@ export async function montarSistema(env, request) {
 ## DADOS OFICIAIS (use somente isto; se não estiver aqui, diga que não sabe e encaminhe ao WhatsApp)
 ### Locais, médicos, agenda e WhatsApp
 ${JSON.stringify(locaisFut)}
+### Clínicas, laboratórios e farmácias PARCEIROS (exames que não fazemos, biópsias, oncologia, manipulação)
+${JSON.stringify(limpar(parceiros || {}))}
 ### Valores, serviços e cirurgias
 ${JSON.stringify(limpar(precos || {}))}
 ### Preparos aprovados
