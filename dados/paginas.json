@@ -1,0 +1,220 @@
+{
+ "_sobre": "Mapa de navegação do site Uroped: páginas, ferramentas e seções da página inicial.",
+ "paginas": [
+  {
+   "url": "https://uroped.social.br/biopsia-de-prostata.html",
+   "titulo": "Biópsia de Próstata: indicação, técnicas e cuidados",
+   "tipo": "conteudo",
+   "resumo": "Biópsia de próstata explicada para o paciente: quando é indicada, papel da ressonância multiparamétrica, via transperineal ou transretal, preparo, riscos e resultado. Diretrizes AUA e EAU. Dr. Gabriel Neves Carneiro, uro"
+  },
+  {
+   "url": "https://uroped.social.br/calculadora-anticolinergica.html",
+   "titulo": "Calculadora de Carga Anticolinérgica (ACB) em português",
+   "tipo": "ferramenta",
+   "resumo": "Calcule a carga anticolinérgica (escala ACB) dos remédios em uso: amitriptilina, oxibutinina, prometazina, dexclorfeniramina e outros. Escore 3 ou mais aumenta o risco de confusão, quedas e perda de memória em idosos. Dr"
+  },
+  {
+   "url": "https://uroped.social.br/calendario-vacinal.html",
+   "titulo": "Calendário Vacinal da Criança SBP 2026/2027 interativo",
+   "tipo": "ferramenta",
+   "resumo": "Informe a data de nascimento e veja as vacinas do SUS por idade, com as datas previstas: BCG, hepatite B, penta, VIP, rotavírus, pneumocócica, meningo, febre amarela, tríplice viral, varicela, hepatite A, HPV. Calendário"
+  },
+  {
+   "url": "https://uroped.social.br/cancer-de-prostata.html",
+   "titulo": "Câncer de Próstata: diagnóstico e tratamento",
+   "tipo": "conteudo",
+   "resumo": "Câncer de próstata explicado: grupos de risco, vigilância ativa, cirurgia (inclusive robótica), radioterapia e efeitos colaterais, segundo as diretrizes da AUA e da EAU. Dr. Gabriel Neves Carneiro, urologista."
+  },
+  {
+   "url": "https://uroped.social.br/cistoscopia-flexivel.html",
+   "titulo": "Cistoscopia Flexível: indicações, preparo e cuidados",
+   "tipo": "conteudo",
+   "resumo": "Cistoscopia flexível explicada: exame da uretra e da bexiga com aparelho fino e câmera, feito no consultório com gel anestésico. Indicações, preparo e cuidados segundo AUA e EAU. Dr. Gabriel Neves Carneiro, urologista."
+  },
+  {
+   "url": "https://uroped.social.br/criptorquidia.html",
+   "titulo": "Criptorquidia: testículo que não desceu e orquidopexia",
+   "tipo": "conteudo",
+   "resumo": "Criptorquidia (testículo que não desceu): quando esperar, por que operar entre 6 e 18 meses, como é a orquidopexia e a recuperação. Dr. Gabriel Neves Carneiro, urologista em Bom Jesus da Lapa."
+  },
+  {
+   "url": "https://uroped.social.br/disfuncao-eretil.html",
+   "titulo": "Disfunção Erétil: causas, avaliação e tratamento",
+   "tipo": "conteudo",
+   "resumo": "Disfunção erétil tem tratamento. Causas, relação com o coração, exames e opções — comprimidos, injeção, vácuo e prótese peniana — segundo AUA e EAU. Dr. Gabriel Neves Carneiro, urologista em Bom Jesus da Lapa."
+  },
+  {
+   "url": "https://uroped.social.br/escala-bristol.html",
+   "titulo": "Escala de Bristol: como saber se o cocô está normal",
+   "tipo": "ferramenta",
+   "resumo": "Escala de Bristol ilustrada: os 7 tipos de fezes, o que indicam e quando o intestino preso precisa de avaliação em crianças e adultos. Dra. Narcisa Malheiro e Dr. Gabriel Carneiro."
+  },
+  {
+   "url": "https://uroped.social.br/estudo-urodinamico.html",
+   "titulo": "Estudo Urodinâmico: o que é, indicações e preparo",
+   "tipo": "conteudo",
+   "resumo": "Entenda o estudo urodinâmico: para que serve, quando é indicado segundo as diretrizes da AUA e EAU, como é feito, preparo e cuidados. Dr. Gabriel Neves Carneiro, urologista em Bom Jesus da Lapa - BA."
+  },
+  {
+   "url": "https://uroped.social.br/exames-e-tratamentos.html",
+   "titulo": "Exames e Tratamentos em Urologia",
+   "tipo": "conteudo",
+   "resumo": "Guia para pacientes sobre exames e tratamentos urológicos: urodinâmica, urofluxometria, cistoscopia, biópsia e rastreio da próstata, incontinência urinária e urologia pediátrica. Baseado nas diretrizes da AUA e EAU."
+  },
+  {
+   "url": "https://uroped.social.br/fimose-infantil.html",
+   "titulo": "Fimose em criança: quando é normal e quando operar",
+   "tipo": "conteudo",
+   "resumo": "Fimose na criança: por que é normal nos primeiros anos, quando usar pomada, quando a cirurgia (postectomia) é indicada e como é a recuperação. Dr. Gabriel Neves Carneiro, urologista em Bom Jesus da Lapa."
+  },
+  {
+   "url": "https://uroped.social.br/fimose.html",
+   "titulo": "Fimose no adulto: sintomas, tratamento e cirurgia",
+   "tipo": "conteudo",
+   "resumo": "Fimose no adulto explicada: quando é normal, quando tratar, pomada, cirurgia de fimose (postectomia) e recuperação. Dr. Gabriel Neves Carneiro, urologista em Bom Jesus da Lapa e região."
+  },
+  {
+   "url": "https://uroped.social.br/gabriel.html",
+   "titulo": "Dr. Gabriel Neves Carneiro — Urologista e Cirurgião Geral",
+   "tipo": "medico",
+   "resumo": "Dr. Gabriel Neves Carneiro (CRM-BA 18.689 · RQE 11463). Urologista com especialização em cirurgia minimamente invasiva e robótica no Sírio-Libanês e Hospital 9 de Julho."
+  },
+  {
+   "url": "https://uroped.social.br/incontinencia-urinaria-de-esforco.html",
+   "titulo": "Incontinência Urinária de Esforço em mulheres e homens",
+   "tipo": "conteudo",
+   "resumo": "Perda de urina ao tossir, espirrar, rir ou fazer exercício tem tratamento. Avaliação, fisioterapia pélvica, sling e opções após cirurgia da próstata, segundo AUA e EAU. Dr. Gabriel Neves Carneiro, urologista."
+  },
+  {
+   "url": "https://uroped.social.br/",
+   "titulo": "Uroped — Urologia e Pediatria de Excelência no Oeste da Bahia",
+   "tipo": "inicio/locais",
+   "resumo": "UROPED Especialidades Médicas: Dr. Gabriel Neves Carneiro (Urologista) e Dra. Narcisa Malheiro (Pediatra e Neonatologista). Consultas, exames diagnósticos e cirurgias em Bom Jesus da Lapa e região."
+  },
+  {
+   "url": "https://uroped.social.br/infertilidade-masculina.html",
+   "titulo": "Infertilidade Masculina: avaliação e tratamento",
+   "tipo": "conteudo",
+   "resumo": "Dificuldade para engravidar? O homem é responsável em cerca de metade dos casos. Espermograma, causas, varicocele, reversão de vasectomia e tratamentos, segundo as diretrizes AUA/ASRM e EAU. Dr. Gabriel Neves Carneiro, u"
+  },
+  {
+   "url": "https://uroped.social.br/mapa.html",
+   "titulo": "Uroped · Onde atendemos",
+   "tipo": "inicio/locais",
+   "resumo": ""
+  },
+  {
+   "url": "https://uroped.social.br/narcisa.html",
+   "titulo": "Dra. Narcisa de Oliveira Malheiro — Pediatra e Neonatologista",
+   "tipo": "medico",
+   "resumo": "Dra. Narcisa Malheiro (CRM-BA 18.232 · RQE 12652 · RQE 12653). Pediatra e Neonatologista com residência pelo HUPES/UFBA e Santa Casa da Bahia."
+  },
+  {
+   "url": "https://uroped.social.br/prostata-e-hiperplasia.html",
+   "titulo": "Próstata: funções e Hiperplasia Prostática Benigna (HPB)",
+   "tipo": "conteudo",
+   "resumo": "Para que serve a próstata, por que ela cresce com a idade e como tratar a hiperplasia prostática benigna: sintomas, remédios e cirurgias, segundo AUA e EAU. Dr. Gabriel Neves Carneiro, urologista."
+  },
+  {
+   "url": "https://uroped.social.br/questionario-bexiga-hiperativa.html",
+   "titulo": "Questionário de Bexiga Hiperativa (OAB-V8) online",
+   "tipo": "ferramenta",
+   "resumo": "Responda as 8 perguntas do OAB-V8 e veja se seus sintomas sugerem bexiga hiperativa: urgência, idas frequentes ao banheiro e perdas de urina. Dr. Gabriel Neves Carneiro, urologista."
+  },
+  {
+   "url": "https://uroped.social.br/questionario-erecao.html",
+   "titulo": "Questionário de Ereção (IIEF-5) online",
+   "tipo": "ferramenta",
+   "resumo": "Responda as 5 perguntas do IIEF-5 (SHIM) e veja se há sinais de disfunção erétil leve, moderada ou grave. Dr. Gabriel Neves Carneiro, urologista em Bom Jesus da Lapa."
+  },
+  {
+   "url": "https://uroped.social.br/questionario-prostata.html",
+   "titulo": "Questionário de Sintomas da Próstata (IPSS) online",
+   "tipo": "ferramenta",
+   "resumo": "Responda em 2 minutos o Escore Internacional de Sintomas Prostáticos (IPSS) e veja se seus sintomas urinários são leves, moderados ou graves. Dr. Gabriel Neves Carneiro, urologista — Bom Jesus da Lapa - BA."
+  },
+  {
+   "url": "https://uroped.social.br/questionario-testosterona.html",
+   "titulo": "Questionário de Testosterona Baixa (ADAM) online",
+   "tipo": "ferramenta",
+   "resumo": "Responda as 10 perguntas do questionário ADAM e veja se seus sintomas sugerem testosterona baixa (DAEM). Dr. Gabriel Neves Carneiro, urologista em Bom Jesus da Lapa."
+  },
+  {
+   "url": "https://uroped.social.br/questionario-xixi-crianca.html",
+   "titulo": "Questionário de Xixi e Cocô da Criança (DVSS)",
+   "tipo": "ferramenta",
+   "resumo": "Escapes de xixi, urgência, infecção urinária de repetição ou intestino preso na criança? Responda o DVSS, escore de disfunção miccional validado no Brasil. Dra. Narcisa Malheiro e Dr. Gabriel Carneiro."
+  },
+  {
+   "url": "https://uroped.social.br/rastreio-cancer-de-prostata.html",
+   "titulo": "Rastreio do Câncer de Próstata: PSA, toque, ressonância e biópsia",
+   "tipo": "conteudo",
+   "resumo": "Quando começar o rastreio do câncer de próstata, o papel do PSA, do toque retal, da ressonância multiparamétrica e da biópsia, segundo as diretrizes da AUA e da EAU. Dr. Gabriel Neves Carneiro, urologista em Bom Jesus da"
+  },
+  {
+   "url": "https://uroped.social.br/reposicao-de-testosterona.html",
+   "titulo": "Testosterona baixa (DAEM) e reposição hormonal no homem",
+   "tipo": "conteudo",
+   "resumo": "DAEM e hipogonadismo: sintomas de testosterona baixa, como confirmar o diagnóstico, quem pode fazer reposição de testosterona, formas de tratamento, riscos e acompanhamento. Dr. Gabriel Neves Carneiro, urologista."
+  },
+  {
+   "url": "https://uroped.social.br/telas-e-criancas.html",
+   "titulo": "Telas e crianças: quanto tempo por idade",
+   "tipo": "conteudo",
+   "resumo": "Quanto tempo de tela é recomendado para cada idade, segundo a Sociedade Brasileira de Pediatria. Sono, refeições, redes sociais e sinais de alerta. Dra. Narcisa Malheiro, pediatra em Bom Jesus da Lapa."
+  },
+  {
+   "url": "https://uroped.social.br/urofluxometria.html",
+   "titulo": "Urofluxometria: exame do jato urinário",
+   "tipo": "conteudo",
+   "resumo": "Urofluxometria: exame simples e não invasivo que mede a força e o volume do jato de urina. Para que serve, preparo e como entender o resultado, segundo AUA e EAU. Dr. Gabriel Neves Carneiro, urologista em Bom Jesus da La"
+  },
+  {
+   "url": "https://uroped.social.br/urologia-pediatrica.html",
+   "titulo": "Urologia Pediátrica: fimose, testículo que não desceu, xixi na cama",
+   "tipo": "conteudo",
+   "resumo": "Fimose, testículo que não desceu, hidrocele, hérnia, infecção urinária e xixi na cama em crianças. Orientações da Uroped — Dr. Gabriel Neves Carneiro (urologista) e Dra. Narcisa Malheiro (pediatra), Bom Jesus da Lapa - B"
+  },
+  {
+   "url": "https://uroped.social.br/vsr-bronquiolite.html",
+   "titulo": "VSR e Bronquiolite: como proteger o seu bebê",
+   "tipo": "conteudo",
+   "resumo": "Vírus sincicial respiratório (VSR) e bronquiolite: sinais de alerta, vacina na gestante e anticorpo nirsevimabe no bebê, segundo a SBP e a AAP. Dra. Narcisa Malheiro, pediatra e neonatologista em Bom Jesus da Lapa."
+  },
+  {
+   "url": "https://pop-q.netlify.app/",
+   "titulo": "Avaliação do Prolapso Genital (POP-Q) — para profissionais",
+   "tipo": "ferramenta",
+   "resumo": "Calculadora externa do sistema POP-Q para estadiar prolapso de órgãos pélvicos (preenchida pelo profissional no exame)."
+  }
+ ],
+ "secoes_inicio": [
+  {
+   "url": "https://uroped.social.br/#locais",
+   "titulo": "Onde atendemos (cidades e clínicas)"
+  },
+  {
+   "url": "https://uroped.social.br/#parceiros",
+   "titulo": "Clínicas parceiras para exames"
+  },
+  {
+   "url": "https://uroped.social.br/#ferramentas",
+   "titulo": "Ferramentas gratuitas"
+  },
+  {
+   "url": "https://uroped.social.br/#faq",
+   "titulo": "Perguntas frequentes"
+  },
+  {
+   "url": "https://uroped.social.br/#uropod",
+   "titulo": "App Uropod (App Store e Google Play)"
+  }
+ ],
+ "apps": [
+  {
+   "nome": "Uropod",
+   "ios": "https://apps.apple.com/br/app/uropod/id6847258139",
+   "android": "https://play.google.com/store/apps/details?id=com.gabrielcarneiro.uropod"
+  }
+ ]
+}

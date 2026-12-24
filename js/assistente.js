@@ -9,6 +9,7 @@
     "Faz cirurgia de pedra nos rins, próstata ou vasectomia?",
     "Onde faço tomografia, ressonância ou biópsia? (parceiros)",
     "Farmácia de manipulação parceira",
+    "Quais questionários e ferramentas o site tem?",
   ];
   const BOAS_VINDAS =
     "Olá! Sou o assistente virtual da Uroped. Posso informar valores, datas e locais de atendimento do Dr. Gabriel e da Dra. Narcisa, e te encaminhar para agendar. Não sou médico e não faço avaliação de saúde. Em caso de urgência, procure o pronto-socorro.";
