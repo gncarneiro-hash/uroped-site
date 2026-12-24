@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Questionário de Testosterona Baixa (ADAM) online | Uroped</title>
+  <meta name="description" content="Responda as 10 perguntas do questionário ADAM e veja se seus sintomas sugerem testosterona baixa (DAEM). Dr. Gabriel Neves Carneiro, urologista em Bom Jesus da Lapa.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/assistente.css">
+  <link rel="stylesheet" href="css/natal.css">
+  <script src="js/natal.js"></script>
+  <style>
+    .q-card { background: var(--bg-white); border: 1px solid var(--border-light); border-radius: var(--radius-lg); padding: 20px 22px; box-shadow: var(--shadow-subtle); }
+    .q-card legend { font-family: var(--font-heading); font-weight: 700; font-size: 16px; color: var(--text-title); line-height: 1.4; padding: 0; margin-bottom: 12px; }
+    .q-card fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+    .q-num { color: var(--primary); margin-right: 6px; }
+    .opcoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
+    .opcoes label { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 8px 12px; border: 1px solid var(--border-light); border-radius: var(--radius-sm); font-size: 14px; color: var(--text-body); cursor: pointer; background: var(--bg-page); }
+    .opcoes input { accent-color: var(--primary); width: 18px; height: 18px; flex-shrink: 0; }
+    .opcoes label:has(input:checked) { border-color: var(--primary); background: var(--primary-light); color: var(--text-title); font-weight: 600; }
+    .q-card.falta { border-color: #C8462A; }
+    #resultado { display: none; border-radius: var(--radius-lg); padding: 26px; border: 2px solid var(--primary); background: var(--bg-white); box-shadow: var(--shadow-subtle); }
+    #resultado .pontos { font-family: var(--font-heading); font-size: 48px; font-weight: 800; color: var(--primary); line-height: 1; }
+    #resultado .faixa { font-family: var(--font-heading); font-size: 22px; font-weight: 800; margin: 6px 0 10px; }
+    #resultado p { font-size: 15px; line-height: 1.6; color: var(--text-body); margin: 0 0 10px; }
+    .barra { height: 10px; border-radius: 999px; background: linear-gradient(90deg, #2E9E5B 0 22%, #E0A92E 22% 57%, #C8462A 57% 100%); position: relative; margin: 14px 0 6px; }
+    .barra span { position: absolute; top: -5px; width: 4px; height: 20px; background: #13262E; border-radius: 2px; }
+    .escala { display: flex; justify-content: space-between; font-size: 12px; color: var(--text-muted); }
+    .btn-calcular { width: 100%; min-height: 52px; border: 0; border-radius: var(--radius-md); background: var(--primary); color: #fff; font-family: var(--font-heading); font-weight: 800; font-size: 17px; cursor: pointer; }
+    .btn-calcular:hover { background: var(--primary-dark); }
+    .alerta { background: #FDF0EC; border: 1px solid #E8B4A4; border-radius: var(--radius-md); padding: 14px 18px; font-size: 14px; line-height: 1.55; color: #3A1A10; }
+  </style>
+  <script src="js/conversao.js" defer></script>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-content">
+      <div class="topbar-item"><span>Clínica Uroderma (Polo Principal) · Bom Jesus da Lapa - BA</span></div>
+      <div class="topbar-item">
+        <a href="https://wa.me/5577998049628?text=Olá!%20Quero%20agendar%20consulta%20com%20o%20Dr.%20Gabriel%20Carneiro." target="_blank" rel="noopener">WhatsApp: (77) 99804-9628</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="main-header">
+    <div class="container nav-content">
+      <a href="index.html" class="brand-logo" aria-label="Voltar para início">
+        <img src="logos/uroped-logo-transparente.png" alt="Logomarca Uroped" class="brand-logo-img">
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">← Início</a>
+        <a href="gabriel.html">Dr. Gabriel</a>
+        <a href="#questionario">Questionário</a>
+      </nav>
+      <a href="https://wa.me/5577998049628?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Gabriel%20Carneiro." target="_blank" rel="noopener" class="btn-header-cta">
+        <span>Agendar Consulta</span>
+      </a>
+    </div>
+  </header>
+
+
+  <section class="hero-wrapper" style="padding: 46px 0;">
+    <div class="container" style="max-width: 760px; text-align: center; position: relative; z-index: 1;">
+      <div class="hero-tag">Saúde do Homem · 1 minuto</div>
+      <h1 class="hero-title" style="font-size: 32px;">Questionário de Testosterona Baixa (ADAM)</h1>
+      <p class="hero-desc" style="margin-left: auto; margin-right: auto;">Cansaço, queda da libido e ereções mais fracas podem ter várias causas, uma delas a testosterona baixa (<strong>DAEM</strong>). Responda as 10 perguntas do <strong>ADAM</strong> (Androgen Deficiency in the Aging Male), um questionário de rastreio.</p>
+    </div>
+  </section>
+
+  <section id="questionario" class="section-pad">
+    <div class="container" style="max-width: 760px;">
+      <p style="font-size: 15px; color: var(--text-body); text-align: center; margin: 0 0 20px;">Responda pensando em como você tem se sentido ultimamente. Suas respostas ficam só no seu aparelho: nada é enviado ao site.</p>
+      <form id="form" style="display: flex; flex-direction: column; gap: 14px;" novalidate>
+        <div id="perguntas" style="display: flex; flex-direction: column; gap: 14px;"></div>
+        <p id="aviso-falta" style="display: none; color: #A3311A; font-weight: 600; text-align: center; margin: 0;">Responda todas as perguntas para ver o resultado.</p>
+        <button type="submit" class="btn-calcular">Ver o resultado</button>
+      </form>
+      <div id="resultado" role="status" aria-live="polite" style="margin-top: 22px;">
+        <div style="font-size: 14px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px;">Resultado</div>
+        <div><span class="pontos" id="r-pontos">0</span> <span style="font-size: 18px; color: var(--text-muted);" id="r-max"></span></div>
+        <div class="faixa" id="r-faixa"></div>
+        <p id="r-texto"></p>
+        <a id="r-wa" href="#" target="_blank" rel="noopener" class="btn-hero-primary" style="display: inline-flex; margin-top: 6px;">Agendar avaliação pelo WhatsApp</a>
+        <p style="font-size: 13px; color: var(--text-muted); margin-top: 14px;">O resultado é positivo quando a resposta é <strong>sim</strong> na pergunta 1 ou na 7, ou em 3 ou mais das outras. É um rastreio: identifica quem deve ser investigado, não confirma a doença. <a href="reposicao-de-testosterona.html">Saiba mais sobre testosterona baixa →</a></p>
+      </div>
+      <div class="alerta" style="margin-top: 22px;"><strong>Não use testosterona por conta própria.</strong> Ela pode causar infertilidade, alterar o sangue e o coração, e só deve ser usada com diagnóstico confirmado e acompanhamento.</div>
+      <p class="refs" style="font-size: 12.5px; color: var(--text-muted); margin-top: 22px;">Baseado no questionário ADAM (Androgen Deficiency in the Aging Male). Morley JE et al., Metabolism 2000.</p>
+    </div>
+  </section>
+
+  <footer class="footer-corporate">
+    <div class="container">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 24px;">
+        <a href="reposicao-de-testosterona.html" style="color: #D6F1F5;">Testosterona baixa (DAEM) →</a>
+        <a href="index.html#ferramentas" style="color: #D6F1F5;">Outras ferramentas →</a>
+      </div>
+      <div class="footer-cfm-compliance" style="padding-top: 20px;">
+        <strong>Dr. Gabriel Neves Carneiro</strong> · CRM-BA 18.689 · RQE 11463 (Urologia) · RQE 8547 (Cirurgia Geral).<br>
+        Questionário baseado no ADAM. Resolução CFM 2.336/2023. Ferramenta educativa; não substitui a consulta médica.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  (function () {
+    var P = [{"t": "Você tem notado diminuição do desejo sexual (libido)?", "o": [["Sim", 1], ["Não", 0]]}, {"t": "Você sente falta de energia?", "o": [["Sim", 1], ["Não", 0]]}, {"t": "Tem notado diminuição da força e/ou da resistência física?", "o": [["Sim", 1], ["Não", 0]]}, {"t": "Você perdeu altura?", "o": [["Sim", 1], ["Não", 0]]}, {"t": "Tem notado menos prazer em viver ou menos alegria?", "o": [["Sim", 1], ["Não", 0]]}, {"t": "Você anda triste e/ou mal-humorado?", "o": [["Sim", 1], ["Não", 0]]}, {"t": "Suas ereções estão menos fortes?", "o": [["Sim", 1], ["Não", 0]]}, {"t": "Notou piora recente na capacidade de praticar esportes ou atividades físicas?", "o": [["Sim", 1], ["Não", 0]]}, {"t": "Você sente sono logo depois do jantar?", "o": [["Sim", 1], ["Não", 0]]}, {"t": "Notou piora recente no seu desempenho no trabalho?", "o": [["Sim", 1], ["Não", 0]]}];
+    var box = document.getElementById('perguntas');
+    P.forEach(function (p, i) {
+      var card = document.createElement('div'); card.className = 'q-card'; card.id = 'q' + i;
+      var fs = document.createElement('fieldset'); var lg = document.createElement('legend');
+      var n = document.createElement('span'); n.className = 'q-num'; n.textContent = (i + 1) + '.';
+      lg.appendChild(n); lg.appendChild(document.createTextNode(p.t)); fs.appendChild(lg);
+      var op = document.createElement('div'); op.className = 'opcoes';
+      p.o.forEach(function (o) {
+        var lb = document.createElement('label'); var inp = document.createElement('input');
+        inp.type = 'radio'; inp.name = 'p' + i; inp.value = o[1];
+        inp.addEventListener('change', function () { card.classList.remove('falta'); });
+        lb.appendChild(inp); lb.appendChild(document.createTextNode(o[0])); op.appendChild(lb);
+      });
+      fs.appendChild(op); card.appendChild(fs); box.appendChild(card);
+    });
+    document.getElementById('form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = [], falta = null;
+      P.forEach(function (p, i) {
+        var m = document.querySelector('input[name="p' + i + '"]:checked'); var card = document.getElementById('q' + i);
+        if (!m) { card.classList.add('falta'); if (!falta) falta = card; v.push(null); return; }
+        v.push(+m.value);
+      });
+      var aviso = document.getElementById('aviso-falta');
+      if (falta) { aviso.style.display = 'block'; falta.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+      aviso.style.display = 'none';
+      var R = (function(v){var t=v.reduce(function(a,b){return a+b;},0);var pos=v[0]===1||v[6]===1||t>=3;
+var faixa,cor,tx;
+if(pos){faixa='Rastreio positivo';cor='#A3311A';tx='Suas respostas sugerem que a <strong>testosterona pode estar baixa</strong>. Esse questionário é sensível, mas não confirma o diagnóstico: muitos desses sintomas também vêm de sono ruim, estresse, depressão, excesso de peso ou diabetes. A confirmação é feita com consulta e dosagem de testosterona pela manhã, em duas coletas.';}
+else{faixa='Rastreio negativo';cor='#1F7A45';tx='Suas respostas não sugerem testosterona baixa. Se os sintomas incomodam, vale conversar com o médico mesmo assim.';}
+return {pontos:t,max:10,faixa:faixa,cor:cor,texto:tx,msg:'Olá! Fiz o questionário ADAM (testosterona) no site da Uroped: '+faixa.toLowerCase()+' ('+t+' respostas sim). Gostaria de agendar uma consulta com o Dr. Gabriel.'};})(v);
+      document.getElementById('r-pontos').textContent = R.pontos;
+      document.getElementById('r-max').textContent = R.max != null ? 'de ' + R.max : '';
+      var f = document.getElementById('r-faixa'); f.textContent = R.faixa; f.style.color = R.cor;
+      document.getElementById('r-texto').innerHTML = R.texto;
+      document.getElementById('r-wa').href = 'https://wa.me/5577998049628?text=' + encodeURIComponent(R.msg);
+      var r = document.getElementById('resultado'); r.style.display = 'block'; r.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  })();
+  </script>
+  <script src="js/assistente.js" defer></script>
+</body>
+</html>
